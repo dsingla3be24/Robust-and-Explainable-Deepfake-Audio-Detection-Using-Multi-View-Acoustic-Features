@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# macOS & IDE Artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+
+# Datasets & Large Binary Caches (Excluded per repository policy)
+dataset/
+*.tar.gz
+*.zip
+cache_wav2vec2_*.pt
+
+# Reports, Research Papers, Presentations & Session/Audit Notes (Excluded)
+ml ppt +report final/
+research_paper/
+ieee research paper /
+AUDIT_REPORT.md
+SESSION_NOTES_*.md
+README.pdf
+scripts/README.md
+tests/README.md
+
+# Static Assets (Excluded from repository push)
+assets/
+
+# Runtime Logs & Temporary Files
+logs/
+*.log
+quarantine.log
+tmp/

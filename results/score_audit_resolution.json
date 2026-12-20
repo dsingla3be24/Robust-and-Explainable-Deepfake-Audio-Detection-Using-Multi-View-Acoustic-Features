@@ -1,0 +1,14 @@
+{
+  "probability_bounds_verified": true,
+  "max_p_fused": 1.0,
+  "min_p_fused": 0.30285608768463135,
+  "fake_median_fused_true": 0.9970543682575226,
+  "markdown_typo_documented": "Report listed 1.0071 due to formatting typo; true value is 0.99705437",
+  "macro_average_auc": 0.49374999999999997,
+  "pooled_auc": 0.4775,
+  "per_dataset_auc": {
+    "Fake-or-Real-mirror": 0.44999999999999996,
+    "In-The-Wild": 0.7075,
+    "MLAAD-tiny": 0.32375
+  }
+}

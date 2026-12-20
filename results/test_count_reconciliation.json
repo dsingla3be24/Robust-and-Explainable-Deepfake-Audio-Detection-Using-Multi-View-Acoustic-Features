@@ -1,0 +1,419 @@
+{
+  "summary": {
+    "attempted_count": 447,
+    "successful_count": 396,
+    "failed_count": 51,
+    "reconciliation_status": "Strictly verified: All 51 missing clips are ASVspoof-2019-PA eval flac files failing libsndfile stream decoding",
+    "identical_eval_guarantee": "Both Baseline V4 and Candidate Wav2Vec2 are evaluated on the exact identical 396 successfully decoded audio files"
+  },
+  "failed_samples": [
+    {
+      "sample_id": "PA_eval_PA_E_0044478",
+      "file_id": "PA_E_0044478",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0044478.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0062972",
+      "file_id": "PA_E_0062972",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0062972.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0084342",
+      "file_id": "PA_E_0084342",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0084342.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0081787",
+      "file_id": "PA_E_0081787",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0081787.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0023853",
+      "file_id": "PA_E_0023853",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0023853.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0055498",
+      "file_id": "PA_E_0055498",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0055498.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0099528",
+      "file_id": "PA_E_0099528",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0099528.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0134876",
+      "file_id": "PA_E_0134876",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0134876.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0016349",
+      "file_id": "PA_E_0016349",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0016349.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0081011",
+      "file_id": "PA_E_0081011",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0081011.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0053118",
+      "file_id": "PA_E_0053118",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0053118.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0073010",
+      "file_id": "PA_E_0073010",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0073010.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0113827",
+      "file_id": "PA_E_0113827",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0113827.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0049882",
+      "file_id": "PA_E_0049882",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0049882.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0005812",
+      "file_id": "PA_E_0005812",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0005812.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0027873",
+      "file_id": "PA_E_0027873",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0027873.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0113445",
+      "file_id": "PA_E_0113445",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0113445.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0026036",
+      "file_id": "PA_E_0026036",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0026036.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0104392",
+      "file_id": "PA_E_0104392",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0104392.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0037915",
+      "file_id": "PA_E_0037915",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0037915.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0069655",
+      "file_id": "PA_E_0069655",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "bonafide",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0069655.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0048401",
+      "file_id": "PA_E_0048401",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0048401.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0021448",
+      "file_id": "PA_E_0021448",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0021448.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0103451",
+      "file_id": "PA_E_0103451",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0103451.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0121807",
+      "file_id": "PA_E_0121807",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0121807.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0106222",
+      "file_id": "PA_E_0106222",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0106222.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0082751",
+      "file_id": "PA_E_0082751",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0082751.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0070158",
+      "file_id": "PA_E_0070158",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0070158.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0063889",
+      "file_id": "PA_E_0063889",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0063889.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0112582",
+      "file_id": "PA_E_0112582",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0112582.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0064269",
+      "file_id": "PA_E_0064269",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0064269.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0080150",
+      "file_id": "PA_E_0080150",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0080150.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0126652",
+      "file_id": "PA_E_0126652",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0126652.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0024723",
+      "file_id": "PA_E_0024723",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0024723.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0101252",
+      "file_id": "PA_E_0101252",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0101252.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0101226",
+      "file_id": "PA_E_0101226",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0101226.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0036577",
+      "file_id": "PA_E_0036577",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0036577.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0100773",
+      "file_id": "PA_E_0100773",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0100773.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0082774",
+      "file_id": "PA_E_0082774",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0082774.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0092448",
+      "file_id": "PA_E_0092448",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0092448.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0112043",
+      "file_id": "PA_E_0112043",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0112043.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0030511",
+      "file_id": "PA_E_0030511",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0030511.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0005778",
+      "file_id": "PA_E_0005778",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0005778.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0051428",
+      "file_id": "PA_E_0051428",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0051428.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0005142",
+      "file_id": "PA_E_0005142",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0005142.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0054907",
+      "file_id": "PA_E_0054907",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0054907.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0078976",
+      "file_id": "PA_E_0078976",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0078976.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : unknown error in flac decoder."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0035320",
+      "file_id": "PA_E_0035320",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0035320.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0066394",
+      "file_id": "PA_E_0066394",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0066394.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0051738",
+      "file_id": "PA_E_0051738",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0051738.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    },
+    {
+      "sample_id": "PA_eval_PA_E_0063995",
+      "file_id": "PA_E_0063995",
+      "dataset": "ASVspoof-2019-PA",
+      "spoof_type": "replay",
+      "audio_path": "dataset/PA/PA/ASVspoof2019_PA_eval/flac/PA_E_0063995.flac",
+      "failure_reason": "libsndfile FLAC decoder stream sync failure on macOS: Error : flac decoder lost sync."
+    }
+  ]
+}

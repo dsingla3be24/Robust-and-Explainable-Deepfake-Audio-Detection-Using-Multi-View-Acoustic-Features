@@ -1,0 +1,7018 @@
+{
+  "description": "Fresh disjoint held-out test split from ASVspoof 2019 evaluation archives",
+  "seed": 20261011,
+  "exclusions_verified": {
+    "overlap_with_previous_dev": 0,
+    "overlap_with_previous_eval": 0,
+    "overlap_with_training": 0
+  },
+  "counts": {
+    "LA_bonafide": 250,
+    "LA_spoof": 250,
+    "PA_bonafide": 250,
+    "PA_spoof": 250,
+    "total": 1000
+  },
+  "samples": [
+    {
+      "file_id": "LA_E_5408013",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5408013.npz"
+    },
+    {
+      "file_id": "LA_E_8436175",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8436175.npz"
+    },
+    {
+      "file_id": "LA_E_3020318",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3020318.npz"
+    },
+    {
+      "file_id": "LA_E_1855209",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1855209.npz"
+    },
+    {
+      "file_id": "LA_E_1815191",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1815191.npz"
+    },
+    {
+      "file_id": "LA_E_4461727",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4461727.npz"
+    },
+    {
+      "file_id": "LA_E_9304529",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9304529.npz"
+    },
+    {
+      "file_id": "LA_E_6095101",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6095101.npz"
+    },
+    {
+      "file_id": "LA_E_2783741",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2783741.npz"
+    },
+    {
+      "file_id": "LA_E_6758797",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6758797.npz"
+    },
+    {
+      "file_id": "LA_E_4879321",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4879321.npz"
+    },
+    {
+      "file_id": "LA_E_6693368",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6693368.npz"
+    },
+    {
+      "file_id": "LA_E_4098797",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4098797.npz"
+    },
+    {
+      "file_id": "LA_E_2315971",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2315971.npz"
+    },
+    {
+      "file_id": "LA_E_6098438",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6098438.npz"
+    },
+    {
+      "file_id": "LA_E_1614025",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1614025.npz"
+    },
+    {
+      "file_id": "LA_E_2330129",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2330129.npz"
+    },
+    {
+      "file_id": "LA_E_7068569",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7068569.npz"
+    },
+    {
+      "file_id": "LA_E_9617795",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9617795.npz"
+    },
+    {
+      "file_id": "LA_E_2131280",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2131280.npz"
+    },
+    {
+      "file_id": "LA_E_2232644",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2232644.npz"
+    },
+    {
+      "file_id": "LA_E_8811224",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8811224.npz"
+    },
+    {
+      "file_id": "LA_E_1773974",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1773974.npz"
+    },
+    {
+      "file_id": "LA_E_5560801",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5560801.npz"
+    },
+    {
+      "file_id": "LA_E_1930996",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1930996.npz"
+    },
+    {
+      "file_id": "LA_E_5895937",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5895937.npz"
+    },
+    {
+      "file_id": "LA_E_7663347",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7663347.npz"
+    },
+    {
+      "file_id": "LA_E_3171675",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3171675.npz"
+    },
+    {
+      "file_id": "LA_E_2395864",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2395864.npz"
+    },
+    {
+      "file_id": "LA_E_8981903",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8981903.npz"
+    },
+    {
+      "file_id": "LA_E_4562708",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4562708.npz"
+    },
+    {
+      "file_id": "LA_E_9101800",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9101800.npz"
+    },
+    {
+      "file_id": "LA_E_7420190",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7420190.npz"
+    },
+    {
+      "file_id": "LA_E_2655242",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2655242.npz"
+    },
+    {
+      "file_id": "LA_E_8674442",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8674442.npz"
+    },
+    {
+      "file_id": "LA_E_6874423",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6874423.npz"
+    },
+    {
+      "file_id": "LA_E_1983133",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1983133.npz"
+    },
+    {
+      "file_id": "LA_E_7137829",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7137829.npz"
+    },
+    {
+      "file_id": "LA_E_9083615",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9083615.npz"
+    },
+    {
+      "file_id": "LA_E_1967774",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1967774.npz"
+    },
+    {
+      "file_id": "LA_E_2645310",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2645310.npz"
+    },
+    {
+      "file_id": "LA_E_5746473",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5746473.npz"
+    },
+    {
+      "file_id": "LA_E_5645003",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5645003.npz"
+    },
+    {
+      "file_id": "LA_E_5906664",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5906664.npz"
+    },
+    {
+      "file_id": "LA_E_6792742",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6792742.npz"
+    },
+    {
+      "file_id": "LA_E_5595530",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5595530.npz"
+    },
+    {
+      "file_id": "LA_E_7961057",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7961057.npz"
+    },
+    {
+      "file_id": "LA_E_2493627",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2493627.npz"
+    },
+    {
+      "file_id": "LA_E_1847184",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1847184.npz"
+    },
+    {
+      "file_id": "LA_E_8127691",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8127691.npz"
+    },
+    {
+      "file_id": "LA_E_3801678",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3801678.npz"
+    },
+    {
+      "file_id": "LA_E_9013459",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9013459.npz"
+    },
+    {
+      "file_id": "LA_E_3795272",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3795272.npz"
+    },
+    {
+      "file_id": "LA_E_9615935",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9615935.npz"
+    },
+    {
+      "file_id": "LA_E_9082970",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9082970.npz"
+    },
+    {
+      "file_id": "LA_E_8644364",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8644364.npz"
+    },
+    {
+      "file_id": "LA_E_3200530",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3200530.npz"
+    },
+    {
+      "file_id": "LA_E_1667231",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1667231.npz"
+    },
+    {
+      "file_id": "LA_E_2360906",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2360906.npz"
+    },
+    {
+      "file_id": "LA_E_4664917",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4664917.npz"
+    },
+    {
+      "file_id": "LA_E_9419336",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9419336.npz"
+    },
+    {
+      "file_id": "LA_E_5130467",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5130467.npz"
+    },
+    {
+      "file_id": "LA_E_8422389",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8422389.npz"
+    },
+    {
+      "file_id": "LA_E_3406513",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3406513.npz"
+    },
+    {
+      "file_id": "LA_E_1922698",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1922698.npz"
+    },
+    {
+      "file_id": "LA_E_7522372",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7522372.npz"
+    },
+    {
+      "file_id": "LA_E_7911861",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7911861.npz"
+    },
+    {
+      "file_id": "LA_E_1804143",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1804143.npz"
+    },
+    {
+      "file_id": "LA_E_8647656",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8647656.npz"
+    },
+    {
+      "file_id": "LA_E_8932014",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8932014.npz"
+    },
+    {
+      "file_id": "LA_E_7301840",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7301840.npz"
+    },
+    {
+      "file_id": "LA_E_6270096",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6270096.npz"
+    },
+    {
+      "file_id": "LA_E_6925972",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6925972.npz"
+    },
+    {
+      "file_id": "LA_E_3683132",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3683132.npz"
+    },
+    {
+      "file_id": "LA_E_8312199",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8312199.npz"
+    },
+    {
+      "file_id": "LA_E_7518630",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7518630.npz"
+    },
+    {
+      "file_id": "LA_E_9336433",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9336433.npz"
+    },
+    {
+      "file_id": "LA_E_5230985",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5230985.npz"
+    },
+    {
+      "file_id": "LA_E_4214323",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4214323.npz"
+    },
+    {
+      "file_id": "LA_E_3176047",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3176047.npz"
+    },
+    {
+      "file_id": "LA_E_1979651",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1979651.npz"
+    },
+    {
+      "file_id": "LA_E_7257740",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7257740.npz"
+    },
+    {
+      "file_id": "LA_E_2082186",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2082186.npz"
+    },
+    {
+      "file_id": "LA_E_1971612",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1971612.npz"
+    },
+    {
+      "file_id": "LA_E_5523278",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5523278.npz"
+    },
+    {
+      "file_id": "LA_E_2163817",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2163817.npz"
+    },
+    {
+      "file_id": "LA_E_3541477",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3541477.npz"
+    },
+    {
+      "file_id": "LA_E_3393580",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3393580.npz"
+    },
+    {
+      "file_id": "LA_E_7828150",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7828150.npz"
+    },
+    {
+      "file_id": "LA_E_1916298",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1916298.npz"
+    },
+    {
+      "file_id": "LA_E_1272114",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1272114.npz"
+    },
+    {
+      "file_id": "LA_E_4697286",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4697286.npz"
+    },
+    {
+      "file_id": "LA_E_5631635",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5631635.npz"
+    },
+    {
+      "file_id": "LA_E_2754224",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2754224.npz"
+    },
+    {
+      "file_id": "LA_E_8609092",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8609092.npz"
+    },
+    {
+      "file_id": "LA_E_7442247",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7442247.npz"
+    },
+    {
+      "file_id": "LA_E_5369306",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5369306.npz"
+    },
+    {
+      "file_id": "LA_E_8796704",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8796704.npz"
+    },
+    {
+      "file_id": "LA_E_6721603",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6721603.npz"
+    },
+    {
+      "file_id": "LA_E_3706860",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3706860.npz"
+    },
+    {
+      "file_id": "LA_E_3422350",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3422350.npz"
+    },
+    {
+      "file_id": "LA_E_6738492",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6738492.npz"
+    },
+    {
+      "file_id": "LA_E_1952207",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1952207.npz"
+    },
+    {
+      "file_id": "LA_E_4920756",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4920756.npz"
+    },
+    {
+      "file_id": "LA_E_4096252",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4096252.npz"
+    },
+    {
+      "file_id": "LA_E_2163780",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2163780.npz"
+    },
+    {
+      "file_id": "LA_E_2130102",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2130102.npz"
+    },
+    {
+      "file_id": "LA_E_7274389",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7274389.npz"
+    },
+    {
+      "file_id": "LA_E_4622624",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4622624.npz"
+    },
+    {
+      "file_id": "LA_E_6152359",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6152359.npz"
+    },
+    {
+      "file_id": "LA_E_8211230",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8211230.npz"
+    },
+    {
+      "file_id": "LA_E_7507879",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7507879.npz"
+    },
+    {
+      "file_id": "LA_E_3235811",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3235811.npz"
+    },
+    {
+      "file_id": "LA_E_8698841",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8698841.npz"
+    },
+    {
+      "file_id": "LA_E_7844149",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7844149.npz"
+    },
+    {
+      "file_id": "LA_E_9021464",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9021464.npz"
+    },
+    {
+      "file_id": "LA_E_3420299",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3420299.npz"
+    },
+    {
+      "file_id": "LA_E_5564043",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5564043.npz"
+    },
+    {
+      "file_id": "LA_E_8797426",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8797426.npz"
+    },
+    {
+      "file_id": "LA_E_4537790",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4537790.npz"
+    },
+    {
+      "file_id": "LA_E_3800397",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3800397.npz"
+    },
+    {
+      "file_id": "LA_E_9977809",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9977809.npz"
+    },
+    {
+      "file_id": "LA_E_2565746",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2565746.npz"
+    },
+    {
+      "file_id": "LA_E_5335220",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5335220.npz"
+    },
+    {
+      "file_id": "LA_E_9290642",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9290642.npz"
+    },
+    {
+      "file_id": "LA_E_2894759",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2894759.npz"
+    },
+    {
+      "file_id": "LA_E_2263934",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2263934.npz"
+    },
+    {
+      "file_id": "LA_E_9310409",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9310409.npz"
+    },
+    {
+      "file_id": "LA_E_7526726",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7526726.npz"
+    },
+    {
+      "file_id": "LA_E_6064827",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6064827.npz"
+    },
+    {
+      "file_id": "LA_E_5388984",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5388984.npz"
+    },
+    {
+      "file_id": "LA_E_8309979",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8309979.npz"
+    },
+    {
+      "file_id": "LA_E_7509342",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7509342.npz"
+    },
+    {
+      "file_id": "LA_E_5418694",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5418694.npz"
+    },
+    {
+      "file_id": "LA_E_9516558",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9516558.npz"
+    },
+    {
+      "file_id": "LA_E_6354812",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6354812.npz"
+    },
+    {
+      "file_id": "LA_E_2333371",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2333371.npz"
+    },
+    {
+      "file_id": "LA_E_9775414",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9775414.npz"
+    },
+    {
+      "file_id": "LA_E_8536139",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8536139.npz"
+    },
+    {
+      "file_id": "LA_E_7354962",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7354962.npz"
+    },
+    {
+      "file_id": "LA_E_3381036",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3381036.npz"
+    },
+    {
+      "file_id": "LA_E_8209138",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8209138.npz"
+    },
+    {
+      "file_id": "LA_E_3231617",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3231617.npz"
+    },
+    {
+      "file_id": "LA_E_5807684",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5807684.npz"
+    },
+    {
+      "file_id": "LA_E_4962374",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4962374.npz"
+    },
+    {
+      "file_id": "LA_E_3768434",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3768434.npz"
+    },
+    {
+      "file_id": "LA_E_8378301",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8378301.npz"
+    },
+    {
+      "file_id": "LA_E_1768192",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1768192.npz"
+    },
+    {
+      "file_id": "LA_E_1636665",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1636665.npz"
+    },
+    {
+      "file_id": "LA_E_4281802",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4281802.npz"
+    },
+    {
+      "file_id": "LA_E_8954659",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8954659.npz"
+    },
+    {
+      "file_id": "LA_E_4229595",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4229595.npz"
+    },
+    {
+      "file_id": "LA_E_2662912",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2662912.npz"
+    },
+    {
+      "file_id": "LA_E_6592171",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6592171.npz"
+    },
+    {
+      "file_id": "LA_E_7856675",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7856675.npz"
+    },
+    {
+      "file_id": "LA_E_8831839",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8831839.npz"
+    },
+    {
+      "file_id": "LA_E_9434072",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9434072.npz"
+    },
+    {
+      "file_id": "LA_E_8432180",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8432180.npz"
+    },
+    {
+      "file_id": "LA_E_9814642",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9814642.npz"
+    },
+    {
+      "file_id": "LA_E_1921667",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1921667.npz"
+    },
+    {
+      "file_id": "LA_E_7225142",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7225142.npz"
+    },
+    {
+      "file_id": "LA_E_3115258",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3115258.npz"
+    },
+    {
+      "file_id": "LA_E_7866716",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7866716.npz"
+    },
+    {
+      "file_id": "LA_E_5459536",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5459536.npz"
+    },
+    {
+      "file_id": "LA_E_9956192",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9956192.npz"
+    },
+    {
+      "file_id": "LA_E_1611400",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1611400.npz"
+    },
+    {
+      "file_id": "LA_E_3670903",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3670903.npz"
+    },
+    {
+      "file_id": "LA_E_3042796",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3042796.npz"
+    },
+    {
+      "file_id": "LA_E_7862182",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7862182.npz"
+    },
+    {
+      "file_id": "LA_E_9857129",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9857129.npz"
+    },
+    {
+      "file_id": "LA_E_1370670",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1370670.npz"
+    },
+    {
+      "file_id": "LA_E_1869249",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1869249.npz"
+    },
+    {
+      "file_id": "LA_E_1700830",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1700830.npz"
+    },
+    {
+      "file_id": "LA_E_2409990",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2409990.npz"
+    },
+    {
+      "file_id": "LA_E_4355697",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4355697.npz"
+    },
+    {
+      "file_id": "LA_E_3749131",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3749131.npz"
+    },
+    {
+      "file_id": "LA_E_4280741",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4280741.npz"
+    },
+    {
+      "file_id": "LA_E_2462161",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2462161.npz"
+    },
+    {
+      "file_id": "LA_E_2467617",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2467617.npz"
+    },
+    {
+      "file_id": "LA_E_8147880",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8147880.npz"
+    },
+    {
+      "file_id": "LA_E_5265099",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5265099.npz"
+    },
+    {
+      "file_id": "LA_E_3369854",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3369854.npz"
+    },
+    {
+      "file_id": "LA_E_9759915",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9759915.npz"
+    },
+    {
+      "file_id": "LA_E_5295660",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5295660.npz"
+    },
+    {
+      "file_id": "LA_E_2773965",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2773965.npz"
+    },
+    {
+      "file_id": "LA_E_2801699",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2801699.npz"
+    },
+    {
+      "file_id": "LA_E_8741967",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8741967.npz"
+    },
+    {
+      "file_id": "LA_E_9657351",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9657351.npz"
+    },
+    {
+      "file_id": "LA_E_1064540",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1064540.npz"
+    },
+    {
+      "file_id": "LA_E_8970114",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8970114.npz"
+    },
+    {
+      "file_id": "LA_E_9274391",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9274391.npz"
+    },
+    {
+      "file_id": "LA_E_5199737",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5199737.npz"
+    },
+    {
+      "file_id": "LA_E_3303674",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3303674.npz"
+    },
+    {
+      "file_id": "LA_E_5882709",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5882709.npz"
+    },
+    {
+      "file_id": "LA_E_4943305",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4943305.npz"
+    },
+    {
+      "file_id": "LA_E_1152151",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1152151.npz"
+    },
+    {
+      "file_id": "LA_E_6677864",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6677864.npz"
+    },
+    {
+      "file_id": "LA_E_6500771",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6500771.npz"
+    },
+    {
+      "file_id": "LA_E_3662025",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3662025.npz"
+    },
+    {
+      "file_id": "LA_E_5544329",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5544329.npz"
+    },
+    {
+      "file_id": "LA_E_4754694",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4754694.npz"
+    },
+    {
+      "file_id": "LA_E_7971137",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7971137.npz"
+    },
+    {
+      "file_id": "LA_E_5558962",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5558962.npz"
+    },
+    {
+      "file_id": "LA_E_2671815",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2671815.npz"
+    },
+    {
+      "file_id": "LA_E_8499364",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8499364.npz"
+    },
+    {
+      "file_id": "LA_E_9717258",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9717258.npz"
+    },
+    {
+      "file_id": "LA_E_1077496",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1077496.npz"
+    },
+    {
+      "file_id": "LA_E_2676217",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2676217.npz"
+    },
+    {
+      "file_id": "LA_E_7699318",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7699318.npz"
+    },
+    {
+      "file_id": "LA_E_7267851",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7267851.npz"
+    },
+    {
+      "file_id": "LA_E_9099011",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9099011.npz"
+    },
+    {
+      "file_id": "LA_E_3623538",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3623538.npz"
+    },
+    {
+      "file_id": "LA_E_9350635",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_9350635.npz"
+    },
+    {
+      "file_id": "LA_E_7995142",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7995142.npz"
+    },
+    {
+      "file_id": "LA_E_4168628",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4168628.npz"
+    },
+    {
+      "file_id": "LA_E_2406410",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2406410.npz"
+    },
+    {
+      "file_id": "LA_E_6994485",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6994485.npz"
+    },
+    {
+      "file_id": "LA_E_6317367",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6317367.npz"
+    },
+    {
+      "file_id": "LA_E_7751649",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7751649.npz"
+    },
+    {
+      "file_id": "LA_E_4046146",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4046146.npz"
+    },
+    {
+      "file_id": "LA_E_6947941",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6947941.npz"
+    },
+    {
+      "file_id": "LA_E_2163149",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2163149.npz"
+    },
+    {
+      "file_id": "LA_E_8944579",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8944579.npz"
+    },
+    {
+      "file_id": "LA_E_6486751",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6486751.npz"
+    },
+    {
+      "file_id": "LA_E_3519895",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3519895.npz"
+    },
+    {
+      "file_id": "LA_E_3149837",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3149837.npz"
+    },
+    {
+      "file_id": "LA_E_2478039",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2478039.npz"
+    },
+    {
+      "file_id": "LA_E_7630278",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7630278.npz"
+    },
+    {
+      "file_id": "LA_E_4735937",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4735937.npz"
+    },
+    {
+      "file_id": "LA_E_5360517",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_5360517.npz"
+    },
+    {
+      "file_id": "LA_E_7233576",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7233576.npz"
+    },
+    {
+      "file_id": "LA_E_1706751",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1706751.npz"
+    },
+    {
+      "file_id": "LA_E_6502439",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6502439.npz"
+    },
+    {
+      "file_id": "LA_E_7962347",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7962347.npz"
+    },
+    {
+      "file_id": "LA_E_7996977",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7996977.npz"
+    },
+    {
+      "file_id": "LA_E_8217952",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8217952.npz"
+    },
+    {
+      "file_id": "LA_E_1626166",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1626166.npz"
+    },
+    {
+      "file_id": "LA_E_7647451",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7647451.npz"
+    },
+    {
+      "file_id": "LA_E_3621931",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3621931.npz"
+    },
+    {
+      "file_id": "LA_E_2337699",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_2337699.npz"
+    },
+    {
+      "file_id": "LA_E_4841254",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4841254.npz"
+    },
+    {
+      "file_id": "LA_E_6610003",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6610003.npz"
+    },
+    {
+      "file_id": "LA_E_3775722",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3775722.npz"
+    },
+    {
+      "file_id": "LA_E_6370347",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6370347.npz"
+    },
+    {
+      "file_id": "LA_E_4387562",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_4387562.npz"
+    },
+    {
+      "file_id": "LA_E_8984337",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_8984337.npz"
+    },
+    {
+      "file_id": "LA_E_6862434",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_6862434.npz"
+    },
+    {
+      "file_id": "LA_E_7799514",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_7799514.npz"
+    },
+    {
+      "file_id": "LA_E_3306877",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_3306877.npz"
+    },
+    {
+      "file_id": "LA_E_1892149",
+      "domain": "LA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval/LA_E_1892149.npz"
+    },
+    {
+      "file_id": "LA_E_6579365",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6579365.npz"
+    },
+    {
+      "file_id": "LA_E_3052952",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3052952.npz"
+    },
+    {
+      "file_id": "LA_E_3435395",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3435395.npz"
+    },
+    {
+      "file_id": "LA_E_2603733",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2603733.npz"
+    },
+    {
+      "file_id": "LA_E_8390907",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8390907.npz"
+    },
+    {
+      "file_id": "LA_E_1853966",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1853966.npz"
+    },
+    {
+      "file_id": "LA_E_7719396",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7719396.npz"
+    },
+    {
+      "file_id": "LA_E_3246420",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3246420.npz"
+    },
+    {
+      "file_id": "LA_E_1719655",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1719655.npz"
+    },
+    {
+      "file_id": "LA_E_6891856",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6891856.npz"
+    },
+    {
+      "file_id": "LA_E_6322932",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6322932.npz"
+    },
+    {
+      "file_id": "LA_E_8616111",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8616111.npz"
+    },
+    {
+      "file_id": "LA_E_5430004",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5430004.npz"
+    },
+    {
+      "file_id": "LA_E_1116957",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1116957.npz"
+    },
+    {
+      "file_id": "LA_E_7172617",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7172617.npz"
+    },
+    {
+      "file_id": "LA_E_2449760",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2449760.npz"
+    },
+    {
+      "file_id": "LA_E_8040345",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8040345.npz"
+    },
+    {
+      "file_id": "LA_E_3822918",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3822918.npz"
+    },
+    {
+      "file_id": "LA_E_3406118",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3406118.npz"
+    },
+    {
+      "file_id": "LA_E_9371769",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9371769.npz"
+    },
+    {
+      "file_id": "LA_E_2488725",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2488725.npz"
+    },
+    {
+      "file_id": "LA_E_1279855",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1279855.npz"
+    },
+    {
+      "file_id": "LA_E_2206984",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2206984.npz"
+    },
+    {
+      "file_id": "LA_E_5510819",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5510819.npz"
+    },
+    {
+      "file_id": "LA_E_3842889",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3842889.npz"
+    },
+    {
+      "file_id": "LA_E_6386188",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6386188.npz"
+    },
+    {
+      "file_id": "LA_E_2446686",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2446686.npz"
+    },
+    {
+      "file_id": "LA_E_3247269",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3247269.npz"
+    },
+    {
+      "file_id": "LA_E_1889838",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1889838.npz"
+    },
+    {
+      "file_id": "LA_E_8920066",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8920066.npz"
+    },
+    {
+      "file_id": "LA_E_9977243",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9977243.npz"
+    },
+    {
+      "file_id": "LA_E_9203327",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9203327.npz"
+    },
+    {
+      "file_id": "LA_E_5733766",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5733766.npz"
+    },
+    {
+      "file_id": "LA_E_8076648",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8076648.npz"
+    },
+    {
+      "file_id": "LA_E_7719530",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7719530.npz"
+    },
+    {
+      "file_id": "LA_E_6198116",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6198116.npz"
+    },
+    {
+      "file_id": "LA_E_5276446",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5276446.npz"
+    },
+    {
+      "file_id": "LA_E_2307093",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2307093.npz"
+    },
+    {
+      "file_id": "LA_E_2090401",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2090401.npz"
+    },
+    {
+      "file_id": "LA_E_6367751",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6367751.npz"
+    },
+    {
+      "file_id": "LA_E_8407745",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8407745.npz"
+    },
+    {
+      "file_id": "LA_E_5421483",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5421483.npz"
+    },
+    {
+      "file_id": "LA_E_7120843",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7120843.npz"
+    },
+    {
+      "file_id": "LA_E_1757957",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1757957.npz"
+    },
+    {
+      "file_id": "LA_E_2084246",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2084246.npz"
+    },
+    {
+      "file_id": "LA_E_7447282",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7447282.npz"
+    },
+    {
+      "file_id": "LA_E_7523386",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7523386.npz"
+    },
+    {
+      "file_id": "LA_E_5465168",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5465168.npz"
+    },
+    {
+      "file_id": "LA_E_1580809",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1580809.npz"
+    },
+    {
+      "file_id": "LA_E_8141376",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8141376.npz"
+    },
+    {
+      "file_id": "LA_E_8280044",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8280044.npz"
+    },
+    {
+      "file_id": "LA_E_8345139",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8345139.npz"
+    },
+    {
+      "file_id": "LA_E_1672977",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1672977.npz"
+    },
+    {
+      "file_id": "LA_E_7041558",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7041558.npz"
+    },
+    {
+      "file_id": "LA_E_4266597",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4266597.npz"
+    },
+    {
+      "file_id": "LA_E_3148083",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3148083.npz"
+    },
+    {
+      "file_id": "LA_E_6298488",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6298488.npz"
+    },
+    {
+      "file_id": "LA_E_3239012",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3239012.npz"
+    },
+    {
+      "file_id": "LA_E_8805374",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8805374.npz"
+    },
+    {
+      "file_id": "LA_E_9899808",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9899808.npz"
+    },
+    {
+      "file_id": "LA_E_6729787",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6729787.npz"
+    },
+    {
+      "file_id": "LA_E_8156421",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8156421.npz"
+    },
+    {
+      "file_id": "LA_E_9381018",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9381018.npz"
+    },
+    {
+      "file_id": "LA_E_3803879",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3803879.npz"
+    },
+    {
+      "file_id": "LA_E_6956534",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6956534.npz"
+    },
+    {
+      "file_id": "LA_E_9420005",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9420005.npz"
+    },
+    {
+      "file_id": "LA_E_7773844",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7773844.npz"
+    },
+    {
+      "file_id": "LA_E_2588580",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2588580.npz"
+    },
+    {
+      "file_id": "LA_E_2926286",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2926286.npz"
+    },
+    {
+      "file_id": "LA_E_1331209",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1331209.npz"
+    },
+    {
+      "file_id": "LA_E_9732278",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9732278.npz"
+    },
+    {
+      "file_id": "LA_E_1832552",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1832552.npz"
+    },
+    {
+      "file_id": "LA_E_1021659",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1021659.npz"
+    },
+    {
+      "file_id": "LA_E_8206313",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8206313.npz"
+    },
+    {
+      "file_id": "LA_E_3864470",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3864470.npz"
+    },
+    {
+      "file_id": "LA_E_7626494",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7626494.npz"
+    },
+    {
+      "file_id": "LA_E_9053818",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9053818.npz"
+    },
+    {
+      "file_id": "LA_E_3147440",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3147440.npz"
+    },
+    {
+      "file_id": "LA_E_4904109",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4904109.npz"
+    },
+    {
+      "file_id": "LA_E_9879911",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9879911.npz"
+    },
+    {
+      "file_id": "LA_E_5373710",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5373710.npz"
+    },
+    {
+      "file_id": "LA_E_8222577",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8222577.npz"
+    },
+    {
+      "file_id": "LA_E_7385973",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7385973.npz"
+    },
+    {
+      "file_id": "LA_E_8297778",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8297778.npz"
+    },
+    {
+      "file_id": "LA_E_3375412",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3375412.npz"
+    },
+    {
+      "file_id": "LA_E_2105326",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2105326.npz"
+    },
+    {
+      "file_id": "LA_E_6296021",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6296021.npz"
+    },
+    {
+      "file_id": "LA_E_1648858",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1648858.npz"
+    },
+    {
+      "file_id": "LA_E_1946813",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1946813.npz"
+    },
+    {
+      "file_id": "LA_E_7496031",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7496031.npz"
+    },
+    {
+      "file_id": "LA_E_5189697",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5189697.npz"
+    },
+    {
+      "file_id": "LA_E_7884570",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7884570.npz"
+    },
+    {
+      "file_id": "LA_E_1191815",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1191815.npz"
+    },
+    {
+      "file_id": "LA_E_5561273",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5561273.npz"
+    },
+    {
+      "file_id": "LA_E_2819067",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2819067.npz"
+    },
+    {
+      "file_id": "LA_E_8688505",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8688505.npz"
+    },
+    {
+      "file_id": "LA_E_3597787",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3597787.npz"
+    },
+    {
+      "file_id": "LA_E_6358017",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6358017.npz"
+    },
+    {
+      "file_id": "LA_E_9622367",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9622367.npz"
+    },
+    {
+      "file_id": "LA_E_3635585",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3635585.npz"
+    },
+    {
+      "file_id": "LA_E_4876253",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4876253.npz"
+    },
+    {
+      "file_id": "LA_E_6372476",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6372476.npz"
+    },
+    {
+      "file_id": "LA_E_7226092",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7226092.npz"
+    },
+    {
+      "file_id": "LA_E_6588171",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6588171.npz"
+    },
+    {
+      "file_id": "LA_E_1048076",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1048076.npz"
+    },
+    {
+      "file_id": "LA_E_3202611",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3202611.npz"
+    },
+    {
+      "file_id": "LA_E_3087981",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3087981.npz"
+    },
+    {
+      "file_id": "LA_E_9787230",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9787230.npz"
+    },
+    {
+      "file_id": "LA_E_3353269",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3353269.npz"
+    },
+    {
+      "file_id": "LA_E_5945812",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5945812.npz"
+    },
+    {
+      "file_id": "LA_E_5473415",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5473415.npz"
+    },
+    {
+      "file_id": "LA_E_5597250",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5597250.npz"
+    },
+    {
+      "file_id": "LA_E_8801740",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8801740.npz"
+    },
+    {
+      "file_id": "LA_E_6536524",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6536524.npz"
+    },
+    {
+      "file_id": "LA_E_2377615",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2377615.npz"
+    },
+    {
+      "file_id": "LA_E_6723201",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6723201.npz"
+    },
+    {
+      "file_id": "LA_E_4672902",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4672902.npz"
+    },
+    {
+      "file_id": "LA_E_8030866",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8030866.npz"
+    },
+    {
+      "file_id": "LA_E_6162757",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6162757.npz"
+    },
+    {
+      "file_id": "LA_E_4692329",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4692329.npz"
+    },
+    {
+      "file_id": "LA_E_7403824",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7403824.npz"
+    },
+    {
+      "file_id": "LA_E_2216668",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2216668.npz"
+    },
+    {
+      "file_id": "LA_E_1468977",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1468977.npz"
+    },
+    {
+      "file_id": "LA_E_1226312",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1226312.npz"
+    },
+    {
+      "file_id": "LA_E_8307587",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8307587.npz"
+    },
+    {
+      "file_id": "LA_E_3965062",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3965062.npz"
+    },
+    {
+      "file_id": "LA_E_1866562",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1866562.npz"
+    },
+    {
+      "file_id": "LA_E_1614839",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1614839.npz"
+    },
+    {
+      "file_id": "LA_E_1346125",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1346125.npz"
+    },
+    {
+      "file_id": "LA_E_7386076",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7386076.npz"
+    },
+    {
+      "file_id": "LA_E_7806837",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7806837.npz"
+    },
+    {
+      "file_id": "LA_E_2869609",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2869609.npz"
+    },
+    {
+      "file_id": "LA_E_5047421",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5047421.npz"
+    },
+    {
+      "file_id": "LA_E_3074900",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3074900.npz"
+    },
+    {
+      "file_id": "LA_E_6530018",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6530018.npz"
+    },
+    {
+      "file_id": "LA_E_5697344",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5697344.npz"
+    },
+    {
+      "file_id": "LA_E_7028050",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7028050.npz"
+    },
+    {
+      "file_id": "LA_E_1485961",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1485961.npz"
+    },
+    {
+      "file_id": "LA_E_5866079",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5866079.npz"
+    },
+    {
+      "file_id": "LA_E_4851678",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4851678.npz"
+    },
+    {
+      "file_id": "LA_E_6062260",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6062260.npz"
+    },
+    {
+      "file_id": "LA_E_7532720",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7532720.npz"
+    },
+    {
+      "file_id": "LA_E_8227977",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8227977.npz"
+    },
+    {
+      "file_id": "LA_E_2739945",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2739945.npz"
+    },
+    {
+      "file_id": "LA_E_6954284",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6954284.npz"
+    },
+    {
+      "file_id": "LA_E_3112644",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3112644.npz"
+    },
+    {
+      "file_id": "LA_E_4754449",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4754449.npz"
+    },
+    {
+      "file_id": "LA_E_7707129",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7707129.npz"
+    },
+    {
+      "file_id": "LA_E_7478851",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7478851.npz"
+    },
+    {
+      "file_id": "LA_E_8256627",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8256627.npz"
+    },
+    {
+      "file_id": "LA_E_9373879",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9373879.npz"
+    },
+    {
+      "file_id": "LA_E_4934687",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4934687.npz"
+    },
+    {
+      "file_id": "LA_E_2143057",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2143057.npz"
+    },
+    {
+      "file_id": "LA_E_5173861",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5173861.npz"
+    },
+    {
+      "file_id": "LA_E_5950535",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5950535.npz"
+    },
+    {
+      "file_id": "LA_E_7948263",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7948263.npz"
+    },
+    {
+      "file_id": "LA_E_9109020",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9109020.npz"
+    },
+    {
+      "file_id": "LA_E_7137193",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7137193.npz"
+    },
+    {
+      "file_id": "LA_E_9848538",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9848538.npz"
+    },
+    {
+      "file_id": "LA_E_7587914",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7587914.npz"
+    },
+    {
+      "file_id": "LA_E_9579273",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9579273.npz"
+    },
+    {
+      "file_id": "LA_E_6550399",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6550399.npz"
+    },
+    {
+      "file_id": "LA_E_8169535",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8169535.npz"
+    },
+    {
+      "file_id": "LA_E_1999542",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1999542.npz"
+    },
+    {
+      "file_id": "LA_E_8313485",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8313485.npz"
+    },
+    {
+      "file_id": "LA_E_9767427",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9767427.npz"
+    },
+    {
+      "file_id": "LA_E_2611821",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2611821.npz"
+    },
+    {
+      "file_id": "LA_E_6585243",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6585243.npz"
+    },
+    {
+      "file_id": "LA_E_3291988",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3291988.npz"
+    },
+    {
+      "file_id": "LA_E_2021073",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2021073.npz"
+    },
+    {
+      "file_id": "LA_E_9746000",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9746000.npz"
+    },
+    {
+      "file_id": "LA_E_8403907",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8403907.npz"
+    },
+    {
+      "file_id": "LA_E_9440155",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9440155.npz"
+    },
+    {
+      "file_id": "LA_E_3143630",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3143630.npz"
+    },
+    {
+      "file_id": "LA_E_7100326",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7100326.npz"
+    },
+    {
+      "file_id": "LA_E_8768403",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8768403.npz"
+    },
+    {
+      "file_id": "LA_E_6571513",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6571513.npz"
+    },
+    {
+      "file_id": "LA_E_3828012",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3828012.npz"
+    },
+    {
+      "file_id": "LA_E_5911135",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5911135.npz"
+    },
+    {
+      "file_id": "LA_E_3107852",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3107852.npz"
+    },
+    {
+      "file_id": "LA_E_4395322",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4395322.npz"
+    },
+    {
+      "file_id": "LA_E_1486449",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1486449.npz"
+    },
+    {
+      "file_id": "LA_E_6024848",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6024848.npz"
+    },
+    {
+      "file_id": "LA_E_3716786",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3716786.npz"
+    },
+    {
+      "file_id": "LA_E_5589374",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5589374.npz"
+    },
+    {
+      "file_id": "LA_E_2063541",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2063541.npz"
+    },
+    {
+      "file_id": "LA_E_3349141",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3349141.npz"
+    },
+    {
+      "file_id": "LA_E_5180118",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5180118.npz"
+    },
+    {
+      "file_id": "LA_E_5949098",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5949098.npz"
+    },
+    {
+      "file_id": "LA_E_6761968",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6761968.npz"
+    },
+    {
+      "file_id": "LA_E_8180526",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8180526.npz"
+    },
+    {
+      "file_id": "LA_E_6743299",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6743299.npz"
+    },
+    {
+      "file_id": "LA_E_1220843",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1220843.npz"
+    },
+    {
+      "file_id": "LA_E_5933870",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5933870.npz"
+    },
+    {
+      "file_id": "LA_E_1697828",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1697828.npz"
+    },
+    {
+      "file_id": "LA_E_9103692",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9103692.npz"
+    },
+    {
+      "file_id": "LA_E_6928542",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6928542.npz"
+    },
+    {
+      "file_id": "LA_E_7994609",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7994609.npz"
+    },
+    {
+      "file_id": "LA_E_5839326",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5839326.npz"
+    },
+    {
+      "file_id": "LA_E_2135583",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2135583.npz"
+    },
+    {
+      "file_id": "LA_E_9718535",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9718535.npz"
+    },
+    {
+      "file_id": "LA_E_5957449",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5957449.npz"
+    },
+    {
+      "file_id": "LA_E_3787833",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3787833.npz"
+    },
+    {
+      "file_id": "LA_E_7837799",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7837799.npz"
+    },
+    {
+      "file_id": "LA_E_2656585",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2656585.npz"
+    },
+    {
+      "file_id": "LA_E_2453958",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2453958.npz"
+    },
+    {
+      "file_id": "LA_E_6503755",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6503755.npz"
+    },
+    {
+      "file_id": "LA_E_1464723",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1464723.npz"
+    },
+    {
+      "file_id": "LA_E_8809395",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8809395.npz"
+    },
+    {
+      "file_id": "LA_E_7177179",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7177179.npz"
+    },
+    {
+      "file_id": "LA_E_5004534",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5004534.npz"
+    },
+    {
+      "file_id": "LA_E_6815757",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6815757.npz"
+    },
+    {
+      "file_id": "LA_E_9890477",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9890477.npz"
+    },
+    {
+      "file_id": "LA_E_8585162",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8585162.npz"
+    },
+    {
+      "file_id": "LA_E_6949838",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6949838.npz"
+    },
+    {
+      "file_id": "LA_E_3456978",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3456978.npz"
+    },
+    {
+      "file_id": "LA_E_9760121",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9760121.npz"
+    },
+    {
+      "file_id": "LA_E_6631690",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6631690.npz"
+    },
+    {
+      "file_id": "LA_E_8162288",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8162288.npz"
+    },
+    {
+      "file_id": "LA_E_7640698",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7640698.npz"
+    },
+    {
+      "file_id": "LA_E_2975935",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2975935.npz"
+    },
+    {
+      "file_id": "LA_E_2005089",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2005089.npz"
+    },
+    {
+      "file_id": "LA_E_3664786",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3664786.npz"
+    },
+    {
+      "file_id": "LA_E_1057613",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1057613.npz"
+    },
+    {
+      "file_id": "LA_E_9209678",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9209678.npz"
+    },
+    {
+      "file_id": "LA_E_7352823",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7352823.npz"
+    },
+    {
+      "file_id": "LA_E_4651071",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4651071.npz"
+    },
+    {
+      "file_id": "LA_E_7213639",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7213639.npz"
+    },
+    {
+      "file_id": "LA_E_7389725",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7389725.npz"
+    },
+    {
+      "file_id": "LA_E_5879567",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_5879567.npz"
+    },
+    {
+      "file_id": "LA_E_2407543",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_2407543.npz"
+    },
+    {
+      "file_id": "LA_E_8402758",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8402758.npz"
+    },
+    {
+      "file_id": "LA_E_1741398",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1741398.npz"
+    },
+    {
+      "file_id": "LA_E_1901246",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1901246.npz"
+    },
+    {
+      "file_id": "LA_E_7530320",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7530320.npz"
+    },
+    {
+      "file_id": "LA_E_9770356",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9770356.npz"
+    },
+    {
+      "file_id": "LA_E_1538514",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_1538514.npz"
+    },
+    {
+      "file_id": "LA_E_8789443",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8789443.npz"
+    },
+    {
+      "file_id": "LA_E_8001963",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8001963.npz"
+    },
+    {
+      "file_id": "LA_E_8529486",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8529486.npz"
+    },
+    {
+      "file_id": "LA_E_6715822",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6715822.npz"
+    },
+    {
+      "file_id": "LA_E_3100175",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_3100175.npz"
+    },
+    {
+      "file_id": "LA_E_7420746",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7420746.npz"
+    },
+    {
+      "file_id": "LA_E_7643151",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7643151.npz"
+    },
+    {
+      "file_id": "LA_E_9888032",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_9888032.npz"
+    },
+    {
+      "file_id": "LA_E_7538833",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7538833.npz"
+    },
+    {
+      "file_id": "LA_E_6452261",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_6452261.npz"
+    },
+    {
+      "file_id": "LA_E_4358353",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_4358353.npz"
+    },
+    {
+      "file_id": "LA_E_7205222",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_7205222.npz"
+    },
+    {
+      "file_id": "LA_E_8326838",
+      "domain": "LA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval/LA_E_8326838.npz"
+    },
+    {
+      "file_id": "PA_E_0057391",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057391.npz"
+    },
+    {
+      "file_id": "PA_E_0002007",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0002007.npz"
+    },
+    {
+      "file_id": "PA_E_0033223",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0033223.npz"
+    },
+    {
+      "file_id": "PA_E_0133027",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0133027.npz"
+    },
+    {
+      "file_id": "PA_E_0006182",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006182.npz"
+    },
+    {
+      "file_id": "PA_E_0024713",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0024713.npz"
+    },
+    {
+      "file_id": "PA_E_0047605",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0047605.npz"
+    },
+    {
+      "file_id": "PA_E_0019032",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0019032.npz"
+    },
+    {
+      "file_id": "PA_E_0133804",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0133804.npz"
+    },
+    {
+      "file_id": "PA_E_0135355",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0135355.npz"
+    },
+    {
+      "file_id": "PA_E_0133487",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0133487.npz"
+    },
+    {
+      "file_id": "PA_E_0098151",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0098151.npz"
+    },
+    {
+      "file_id": "PA_E_0132008",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0132008.npz"
+    },
+    {
+      "file_id": "PA_E_0099893",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0099893.npz"
+    },
+    {
+      "file_id": "PA_E_0090122",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090122.npz"
+    },
+    {
+      "file_id": "PA_E_0126445",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0126445.npz"
+    },
+    {
+      "file_id": "PA_E_0035635",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0035635.npz"
+    },
+    {
+      "file_id": "PA_E_0100645",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0100645.npz"
+    },
+    {
+      "file_id": "PA_E_0101140",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0101140.npz"
+    },
+    {
+      "file_id": "PA_E_0034215",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0034215.npz"
+    },
+    {
+      "file_id": "PA_E_0020720",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0020720.npz"
+    },
+    {
+      "file_id": "PA_E_0111951",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0111951.npz"
+    },
+    {
+      "file_id": "PA_E_0024669",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0024669.npz"
+    },
+    {
+      "file_id": "PA_E_0090486",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090486.npz"
+    },
+    {
+      "file_id": "PA_E_0126204",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0126204.npz"
+    },
+    {
+      "file_id": "PA_E_0009618",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0009618.npz"
+    },
+    {
+      "file_id": "PA_E_0022752",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0022752.npz"
+    },
+    {
+      "file_id": "PA_E_0068231",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0068231.npz"
+    },
+    {
+      "file_id": "PA_E_0083890",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0083890.npz"
+    },
+    {
+      "file_id": "PA_E_0087912",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0087912.npz"
+    },
+    {
+      "file_id": "PA_E_0102661",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0102661.npz"
+    },
+    {
+      "file_id": "PA_E_0112714",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112714.npz"
+    },
+    {
+      "file_id": "PA_E_0079999",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0079999.npz"
+    },
+    {
+      "file_id": "PA_E_0028103",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0028103.npz"
+    },
+    {
+      "file_id": "PA_E_0032159",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0032159.npz"
+    },
+    {
+      "file_id": "PA_E_0018925",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0018925.npz"
+    },
+    {
+      "file_id": "PA_E_0091050",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0091050.npz"
+    },
+    {
+      "file_id": "PA_E_0045686",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0045686.npz"
+    },
+    {
+      "file_id": "PA_E_0051670",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0051670.npz"
+    },
+    {
+      "file_id": "PA_E_0069486",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0069486.npz"
+    },
+    {
+      "file_id": "PA_E_0071899",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0071899.npz"
+    },
+    {
+      "file_id": "PA_E_0098196",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0098196.npz"
+    },
+    {
+      "file_id": "PA_E_0008126",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0008126.npz"
+    },
+    {
+      "file_id": "PA_E_0052168",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0052168.npz"
+    },
+    {
+      "file_id": "PA_E_0025153",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0025153.npz"
+    },
+    {
+      "file_id": "PA_E_0052285",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0052285.npz"
+    },
+    {
+      "file_id": "PA_E_0113181",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0113181.npz"
+    },
+    {
+      "file_id": "PA_E_0037538",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037538.npz"
+    },
+    {
+      "file_id": "PA_E_0095223",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0095223.npz"
+    },
+    {
+      "file_id": "PA_E_0067458",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0067458.npz"
+    },
+    {
+      "file_id": "PA_E_0119333",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119333.npz"
+    },
+    {
+      "file_id": "PA_E_0064903",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0064903.npz"
+    },
+    {
+      "file_id": "PA_E_0057312",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057312.npz"
+    },
+    {
+      "file_id": "PA_E_0103282",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0103282.npz"
+    },
+    {
+      "file_id": "PA_E_0065868",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0065868.npz"
+    },
+    {
+      "file_id": "PA_E_0126974",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0126974.npz"
+    },
+    {
+      "file_id": "PA_E_0130413",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0130413.npz"
+    },
+    {
+      "file_id": "PA_E_0101730",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0101730.npz"
+    },
+    {
+      "file_id": "PA_E_0030779",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030779.npz"
+    },
+    {
+      "file_id": "PA_E_0004068",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0004068.npz"
+    },
+    {
+      "file_id": "PA_E_0117406",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0117406.npz"
+    },
+    {
+      "file_id": "PA_E_0036041",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0036041.npz"
+    },
+    {
+      "file_id": "PA_E_0100762",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0100762.npz"
+    },
+    {
+      "file_id": "PA_E_0134420",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0134420.npz"
+    },
+    {
+      "file_id": "PA_E_0052135",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0052135.npz"
+    },
+    {
+      "file_id": "PA_E_0018771",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0018771.npz"
+    },
+    {
+      "file_id": "PA_E_0055980",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0055980.npz"
+    },
+    {
+      "file_id": "PA_E_0131985",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0131985.npz"
+    },
+    {
+      "file_id": "PA_E_0120219",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0120219.npz"
+    },
+    {
+      "file_id": "PA_E_0057111",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057111.npz"
+    },
+    {
+      "file_id": "PA_E_0061482",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0061482.npz"
+    },
+    {
+      "file_id": "PA_E_0090447",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090447.npz"
+    },
+    {
+      "file_id": "PA_E_0113239",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0113239.npz"
+    },
+    {
+      "file_id": "PA_E_0119961",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119961.npz"
+    },
+    {
+      "file_id": "PA_E_0132169",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0132169.npz"
+    },
+    {
+      "file_id": "PA_E_0125723",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0125723.npz"
+    },
+    {
+      "file_id": "PA_E_0064423",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0064423.npz"
+    },
+    {
+      "file_id": "PA_E_0107011",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0107011.npz"
+    },
+    {
+      "file_id": "PA_E_0054509",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054509.npz"
+    },
+    {
+      "file_id": "PA_E_0010647",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010647.npz"
+    },
+    {
+      "file_id": "PA_E_0023249",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023249.npz"
+    },
+    {
+      "file_id": "PA_E_0068372",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0068372.npz"
+    },
+    {
+      "file_id": "PA_E_0089000",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089000.npz"
+    },
+    {
+      "file_id": "PA_E_0085396",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085396.npz"
+    },
+    {
+      "file_id": "PA_E_0037537",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037537.npz"
+    },
+    {
+      "file_id": "PA_E_0136990",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136990.npz"
+    },
+    {
+      "file_id": "PA_E_0023796",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023796.npz"
+    },
+    {
+      "file_id": "PA_E_0097081",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0097081.npz"
+    },
+    {
+      "file_id": "PA_E_0123525",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0123525.npz"
+    },
+    {
+      "file_id": "PA_E_0006159",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006159.npz"
+    },
+    {
+      "file_id": "PA_E_0030642",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030642.npz"
+    },
+    {
+      "file_id": "PA_E_0134795",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0134795.npz"
+    },
+    {
+      "file_id": "PA_E_0124234",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0124234.npz"
+    },
+    {
+      "file_id": "PA_E_0070744",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0070744.npz"
+    },
+    {
+      "file_id": "PA_E_0126836",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0126836.npz"
+    },
+    {
+      "file_id": "PA_E_0003728",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0003728.npz"
+    },
+    {
+      "file_id": "PA_E_0070111",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0070111.npz"
+    },
+    {
+      "file_id": "PA_E_0072020",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0072020.npz"
+    },
+    {
+      "file_id": "PA_E_0089440",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089440.npz"
+    },
+    {
+      "file_id": "PA_E_0089449",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089449.npz"
+    },
+    {
+      "file_id": "PA_E_0044206",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0044206.npz"
+    },
+    {
+      "file_id": "PA_E_0124139",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0124139.npz"
+    },
+    {
+      "file_id": "PA_E_0006289",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006289.npz"
+    },
+    {
+      "file_id": "PA_E_0027376",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0027376.npz"
+    },
+    {
+      "file_id": "PA_E_0085031",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085031.npz"
+    },
+    {
+      "file_id": "PA_E_0073053",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0073053.npz"
+    },
+    {
+      "file_id": "PA_E_0010881",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010881.npz"
+    },
+    {
+      "file_id": "PA_E_0057474",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057474.npz"
+    },
+    {
+      "file_id": "PA_E_0014710",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0014710.npz"
+    },
+    {
+      "file_id": "PA_E_0072767",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0072767.npz"
+    },
+    {
+      "file_id": "PA_E_0019303",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0019303.npz"
+    },
+    {
+      "file_id": "PA_E_0116429",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0116429.npz"
+    },
+    {
+      "file_id": "PA_E_0133464",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0133464.npz"
+    },
+    {
+      "file_id": "PA_E_0038958",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0038958.npz"
+    },
+    {
+      "file_id": "PA_E_0051988",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0051988.npz"
+    },
+    {
+      "file_id": "PA_E_0083462",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0083462.npz"
+    },
+    {
+      "file_id": "PA_E_0072544",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0072544.npz"
+    },
+    {
+      "file_id": "PA_E_0025125",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0025125.npz"
+    },
+    {
+      "file_id": "PA_E_0136751",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136751.npz"
+    },
+    {
+      "file_id": "PA_E_0115214",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0115214.npz"
+    },
+    {
+      "file_id": "PA_E_0001297",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0001297.npz"
+    },
+    {
+      "file_id": "PA_E_0040919",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0040919.npz"
+    },
+    {
+      "file_id": "PA_E_0086033",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0086033.npz"
+    },
+    {
+      "file_id": "PA_E_0054425",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054425.npz"
+    },
+    {
+      "file_id": "PA_E_0077600",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0077600.npz"
+    },
+    {
+      "file_id": "PA_E_0071323",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0071323.npz"
+    },
+    {
+      "file_id": "PA_E_0132576",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0132576.npz"
+    },
+    {
+      "file_id": "PA_E_0088096",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0088096.npz"
+    },
+    {
+      "file_id": "PA_E_0003605",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0003605.npz"
+    },
+    {
+      "file_id": "PA_E_0076024",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0076024.npz"
+    },
+    {
+      "file_id": "PA_E_0096684",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0096684.npz"
+    },
+    {
+      "file_id": "PA_E_0031895",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0031895.npz"
+    },
+    {
+      "file_id": "PA_E_0023671",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023671.npz"
+    },
+    {
+      "file_id": "PA_E_0023886",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023886.npz"
+    },
+    {
+      "file_id": "PA_E_0101008",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0101008.npz"
+    },
+    {
+      "file_id": "PA_E_0020195",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0020195.npz"
+    },
+    {
+      "file_id": "PA_E_0020371",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0020371.npz"
+    },
+    {
+      "file_id": "PA_E_0082073",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0082073.npz"
+    },
+    {
+      "file_id": "PA_E_0011081",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0011081.npz"
+    },
+    {
+      "file_id": "PA_E_0106833",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106833.npz"
+    },
+    {
+      "file_id": "PA_E_0129300",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0129300.npz"
+    },
+    {
+      "file_id": "PA_E_0042817",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0042817.npz"
+    },
+    {
+      "file_id": "PA_E_0043203",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0043203.npz"
+    },
+    {
+      "file_id": "PA_E_0085421",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085421.npz"
+    },
+    {
+      "file_id": "PA_E_0081811",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0081811.npz"
+    },
+    {
+      "file_id": "PA_E_0075003",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0075003.npz"
+    },
+    {
+      "file_id": "PA_E_0002156",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0002156.npz"
+    },
+    {
+      "file_id": "PA_E_0076651",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0076651.npz"
+    },
+    {
+      "file_id": "PA_E_0118213",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0118213.npz"
+    },
+    {
+      "file_id": "PA_E_0010174",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010174.npz"
+    },
+    {
+      "file_id": "PA_E_0023058",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023058.npz"
+    },
+    {
+      "file_id": "PA_E_0135988",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0135988.npz"
+    },
+    {
+      "file_id": "PA_E_0012109",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0012109.npz"
+    },
+    {
+      "file_id": "PA_E_0130862",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0130862.npz"
+    },
+    {
+      "file_id": "PA_E_0128098",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128098.npz"
+    },
+    {
+      "file_id": "PA_E_0089293",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089293.npz"
+    },
+    {
+      "file_id": "PA_E_0128213",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128213.npz"
+    },
+    {
+      "file_id": "PA_E_0040134",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0040134.npz"
+    },
+    {
+      "file_id": "PA_E_0006493",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006493.npz"
+    },
+    {
+      "file_id": "PA_E_0055940",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0055940.npz"
+    },
+    {
+      "file_id": "PA_E_0112511",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112511.npz"
+    },
+    {
+      "file_id": "PA_E_0052908",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0052908.npz"
+    },
+    {
+      "file_id": "PA_E_0037946",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037946.npz"
+    },
+    {
+      "file_id": "PA_E_0104846",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104846.npz"
+    },
+    {
+      "file_id": "PA_E_0016768",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0016768.npz"
+    },
+    {
+      "file_id": "PA_E_0066163",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066163.npz"
+    },
+    {
+      "file_id": "PA_E_0079051",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0079051.npz"
+    },
+    {
+      "file_id": "PA_E_0104934",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104934.npz"
+    },
+    {
+      "file_id": "PA_E_0043382",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0043382.npz"
+    },
+    {
+      "file_id": "PA_E_0106876",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106876.npz"
+    },
+    {
+      "file_id": "PA_E_0030874",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030874.npz"
+    },
+    {
+      "file_id": "PA_E_0137023",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0137023.npz"
+    },
+    {
+      "file_id": "PA_E_0115742",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0115742.npz"
+    },
+    {
+      "file_id": "PA_E_0046590",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0046590.npz"
+    },
+    {
+      "file_id": "PA_E_0031037",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0031037.npz"
+    },
+    {
+      "file_id": "PA_E_0044310",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0044310.npz"
+    },
+    {
+      "file_id": "PA_E_0091053",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0091053.npz"
+    },
+    {
+      "file_id": "PA_E_0089608",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089608.npz"
+    },
+    {
+      "file_id": "PA_E_0019712",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0019712.npz"
+    },
+    {
+      "file_id": "PA_E_0127976",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0127976.npz"
+    },
+    {
+      "file_id": "PA_E_0104103",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104103.npz"
+    },
+    {
+      "file_id": "PA_E_0095641",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0095641.npz"
+    },
+    {
+      "file_id": "PA_E_0037974",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037974.npz"
+    },
+    {
+      "file_id": "PA_E_0024990",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0024990.npz"
+    },
+    {
+      "file_id": "PA_E_0054532",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054532.npz"
+    },
+    {
+      "file_id": "PA_E_0013769",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0013769.npz"
+    },
+    {
+      "file_id": "PA_E_0010590",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010590.npz"
+    },
+    {
+      "file_id": "PA_E_0025156",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0025156.npz"
+    },
+    {
+      "file_id": "PA_E_0032724",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0032724.npz"
+    },
+    {
+      "file_id": "PA_E_0083031",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0083031.npz"
+    },
+    {
+      "file_id": "PA_E_0081456",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0081456.npz"
+    },
+    {
+      "file_id": "PA_E_0089957",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089957.npz"
+    },
+    {
+      "file_id": "PA_E_0038288",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0038288.npz"
+    },
+    {
+      "file_id": "PA_E_0066159",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066159.npz"
+    },
+    {
+      "file_id": "PA_E_0136020",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136020.npz"
+    },
+    {
+      "file_id": "PA_E_0001294",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0001294.npz"
+    },
+    {
+      "file_id": "PA_E_0126654",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0126654.npz"
+    },
+    {
+      "file_id": "PA_E_0108015",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0108015.npz"
+    },
+    {
+      "file_id": "PA_E_0013739",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0013739.npz"
+    },
+    {
+      "file_id": "PA_E_0108041",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0108041.npz"
+    },
+    {
+      "file_id": "PA_E_0029194",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0029194.npz"
+    },
+    {
+      "file_id": "PA_E_0112219",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112219.npz"
+    },
+    {
+      "file_id": "PA_E_0035715",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0035715.npz"
+    },
+    {
+      "file_id": "PA_E_0058353",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0058353.npz"
+    },
+    {
+      "file_id": "PA_E_0006517",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006517.npz"
+    },
+    {
+      "file_id": "PA_E_0016501",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0016501.npz"
+    },
+    {
+      "file_id": "PA_E_0068880",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0068880.npz"
+    },
+    {
+      "file_id": "PA_E_0004298",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0004298.npz"
+    },
+    {
+      "file_id": "PA_E_0065031",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0065031.npz"
+    },
+    {
+      "file_id": "PA_E_0134945",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0134945.npz"
+    },
+    {
+      "file_id": "PA_E_0095357",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0095357.npz"
+    },
+    {
+      "file_id": "PA_E_0072454",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0072454.npz"
+    },
+    {
+      "file_id": "PA_E_0084287",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0084287.npz"
+    },
+    {
+      "file_id": "PA_E_0123192",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0123192.npz"
+    },
+    {
+      "file_id": "PA_E_0110412",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0110412.npz"
+    },
+    {
+      "file_id": "PA_E_0104737",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104737.npz"
+    },
+    {
+      "file_id": "PA_E_0003894",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0003894.npz"
+    },
+    {
+      "file_id": "PA_E_0134773",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0134773.npz"
+    },
+    {
+      "file_id": "PA_E_0104869",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104869.npz"
+    },
+    {
+      "file_id": "PA_E_0029875",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0029875.npz"
+    },
+    {
+      "file_id": "PA_E_0120138",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0120138.npz"
+    },
+    {
+      "file_id": "PA_E_0112848",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112848.npz"
+    },
+    {
+      "file_id": "PA_E_0135076",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0135076.npz"
+    },
+    {
+      "file_id": "PA_E_0110372",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0110372.npz"
+    },
+    {
+      "file_id": "PA_E_0023640",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023640.npz"
+    },
+    {
+      "file_id": "PA_E_0104593",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104593.npz"
+    },
+    {
+      "file_id": "PA_E_0011775",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0011775.npz"
+    },
+    {
+      "file_id": "PA_E_0087160",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0087160.npz"
+    },
+    {
+      "file_id": "PA_E_0039903",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039903.npz"
+    },
+    {
+      "file_id": "PA_E_0106094",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106094.npz"
+    },
+    {
+      "file_id": "PA_E_0110939",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0110939.npz"
+    },
+    {
+      "file_id": "PA_E_0117400",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0117400.npz"
+    },
+    {
+      "file_id": "PA_E_0107382",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0107382.npz"
+    },
+    {
+      "file_id": "PA_E_0065551",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0065551.npz"
+    },
+    {
+      "file_id": "PA_E_0057200",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057200.npz"
+    },
+    {
+      "file_id": "PA_E_0074783",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0074783.npz"
+    },
+    {
+      "file_id": "PA_E_0116234",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0116234.npz"
+    },
+    {
+      "file_id": "PA_E_0035655",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0035655.npz"
+    },
+    {
+      "file_id": "PA_E_0071973",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0071973.npz"
+    },
+    {
+      "file_id": "PA_E_0027917",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0027917.npz"
+    },
+    {
+      "file_id": "PA_E_0028104",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0028104.npz"
+    },
+    {
+      "file_id": "PA_E_0034823",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0034823.npz"
+    },
+    {
+      "file_id": "PA_E_0070113",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0070113.npz"
+    },
+    {
+      "file_id": "PA_E_0136469",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136469.npz"
+    },
+    {
+      "file_id": "PA_E_0015970",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0015970.npz"
+    },
+    {
+      "file_id": "PA_E_0009336",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0009336.npz"
+    },
+    {
+      "file_id": "PA_E_0047156",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0047156.npz"
+    },
+    {
+      "file_id": "PA_E_0060951",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0060951.npz"
+    },
+    {
+      "file_id": "PA_E_0081984",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0081984.npz"
+    },
+    {
+      "file_id": "PA_E_0058559",
+      "domain": "PA",
+      "true_label": 0,
+      "true_label_str": "bonafide",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0058559.npz"
+    },
+    {
+      "file_id": "PA_E_0039846",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039846.npz"
+    },
+    {
+      "file_id": "PA_E_0132886",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0132886.npz"
+    },
+    {
+      "file_id": "PA_E_0128869",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128869.npz"
+    },
+    {
+      "file_id": "PA_E_0035134",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0035134.npz"
+    },
+    {
+      "file_id": "PA_E_0133787",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0133787.npz"
+    },
+    {
+      "file_id": "PA_E_0129592",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0129592.npz"
+    },
+    {
+      "file_id": "PA_E_0007135",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0007135.npz"
+    },
+    {
+      "file_id": "PA_E_0012043",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0012043.npz"
+    },
+    {
+      "file_id": "PA_E_0009396",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0009396.npz"
+    },
+    {
+      "file_id": "PA_E_0047800",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0047800.npz"
+    },
+    {
+      "file_id": "PA_E_0105453",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105453.npz"
+    },
+    {
+      "file_id": "PA_E_0019312",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0019312.npz"
+    },
+    {
+      "file_id": "PA_E_0063971",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0063971.npz"
+    },
+    {
+      "file_id": "PA_E_0036244",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0036244.npz"
+    },
+    {
+      "file_id": "PA_E_0091429",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0091429.npz"
+    },
+    {
+      "file_id": "PA_E_0075886",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0075886.npz"
+    },
+    {
+      "file_id": "PA_E_0006291",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006291.npz"
+    },
+    {
+      "file_id": "PA_E_0088283",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0088283.npz"
+    },
+    {
+      "file_id": "PA_E_0024533",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0024533.npz"
+    },
+    {
+      "file_id": "PA_E_0084748",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0084748.npz"
+    },
+    {
+      "file_id": "PA_E_0015529",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0015529.npz"
+    },
+    {
+      "file_id": "PA_E_0016260",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0016260.npz"
+    },
+    {
+      "file_id": "PA_E_0079869",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0079869.npz"
+    },
+    {
+      "file_id": "PA_E_0038411",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0038411.npz"
+    },
+    {
+      "file_id": "PA_E_0026177",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0026177.npz"
+    },
+    {
+      "file_id": "PA_E_0077177",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0077177.npz"
+    },
+    {
+      "file_id": "PA_E_0087182",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0087182.npz"
+    },
+    {
+      "file_id": "PA_E_0075367",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0075367.npz"
+    },
+    {
+      "file_id": "PA_E_0066075",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066075.npz"
+    },
+    {
+      "file_id": "PA_E_0017429",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0017429.npz"
+    },
+    {
+      "file_id": "PA_E_0067982",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0067982.npz"
+    },
+    {
+      "file_id": "PA_E_0092891",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0092891.npz"
+    },
+    {
+      "file_id": "PA_E_0023571",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023571.npz"
+    },
+    {
+      "file_id": "PA_E_0023842",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023842.npz"
+    },
+    {
+      "file_id": "PA_E_0129224",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0129224.npz"
+    },
+    {
+      "file_id": "PA_E_0011633",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0011633.npz"
+    },
+    {
+      "file_id": "PA_E_0066930",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066930.npz"
+    },
+    {
+      "file_id": "PA_E_0071134",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0071134.npz"
+    },
+    {
+      "file_id": "PA_E_0028307",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0028307.npz"
+    },
+    {
+      "file_id": "PA_E_0082697",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0082697.npz"
+    },
+    {
+      "file_id": "PA_E_0037901",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037901.npz"
+    },
+    {
+      "file_id": "PA_E_0017295",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0017295.npz"
+    },
+    {
+      "file_id": "PA_E_0028085",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0028085.npz"
+    },
+    {
+      "file_id": "PA_E_0118570",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0118570.npz"
+    },
+    {
+      "file_id": "PA_E_0101389",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0101389.npz"
+    },
+    {
+      "file_id": "PA_E_0010581",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010581.npz"
+    },
+    {
+      "file_id": "PA_E_0130906",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0130906.npz"
+    },
+    {
+      "file_id": "PA_E_0056014",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0056014.npz"
+    },
+    {
+      "file_id": "PA_E_0102344",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0102344.npz"
+    },
+    {
+      "file_id": "PA_E_0090141",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090141.npz"
+    },
+    {
+      "file_id": "PA_E_0065911",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0065911.npz"
+    },
+    {
+      "file_id": "PA_E_0112765",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112765.npz"
+    },
+    {
+      "file_id": "PA_E_0002191",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0002191.npz"
+    },
+    {
+      "file_id": "PA_E_0088574",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0088574.npz"
+    },
+    {
+      "file_id": "PA_E_0012549",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0012549.npz"
+    },
+    {
+      "file_id": "PA_E_0029308",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0029308.npz"
+    },
+    {
+      "file_id": "PA_E_0010895",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010895.npz"
+    },
+    {
+      "file_id": "PA_E_0030040",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030040.npz"
+    },
+    {
+      "file_id": "PA_E_0082447",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0082447.npz"
+    },
+    {
+      "file_id": "PA_E_0046255",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0046255.npz"
+    },
+    {
+      "file_id": "PA_E_0123429",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0123429.npz"
+    },
+    {
+      "file_id": "PA_E_0078375",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0078375.npz"
+    },
+    {
+      "file_id": "PA_E_0051734",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0051734.npz"
+    },
+    {
+      "file_id": "PA_E_0035821",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0035821.npz"
+    },
+    {
+      "file_id": "PA_E_0086712",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0086712.npz"
+    },
+    {
+      "file_id": "PA_E_0000580",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0000580.npz"
+    },
+    {
+      "file_id": "PA_E_0013571",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0013571.npz"
+    },
+    {
+      "file_id": "PA_E_0022929",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0022929.npz"
+    },
+    {
+      "file_id": "PA_E_0109337",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0109337.npz"
+    },
+    {
+      "file_id": "PA_E_0066003",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066003.npz"
+    },
+    {
+      "file_id": "PA_E_0085968",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085968.npz"
+    },
+    {
+      "file_id": "PA_E_0016755",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0016755.npz"
+    },
+    {
+      "file_id": "PA_E_0045077",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0045077.npz"
+    },
+    {
+      "file_id": "PA_E_0089945",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089945.npz"
+    },
+    {
+      "file_id": "PA_E_0136498",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136498.npz"
+    },
+    {
+      "file_id": "PA_E_0115801",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0115801.npz"
+    },
+    {
+      "file_id": "PA_E_0032579",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0032579.npz"
+    },
+    {
+      "file_id": "PA_E_0021447",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0021447.npz"
+    },
+    {
+      "file_id": "PA_E_0084322",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0084322.npz"
+    },
+    {
+      "file_id": "PA_E_0009914",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0009914.npz"
+    },
+    {
+      "file_id": "PA_E_0045556",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0045556.npz"
+    },
+    {
+      "file_id": "PA_E_0042457",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0042457.npz"
+    },
+    {
+      "file_id": "PA_E_0111049",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0111049.npz"
+    },
+    {
+      "file_id": "PA_E_0014139",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0014139.npz"
+    },
+    {
+      "file_id": "PA_E_0090837",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090837.npz"
+    },
+    {
+      "file_id": "PA_E_0125522",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0125522.npz"
+    },
+    {
+      "file_id": "PA_E_0064652",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0064652.npz"
+    },
+    {
+      "file_id": "PA_E_0068565",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0068565.npz"
+    },
+    {
+      "file_id": "PA_E_0128208",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128208.npz"
+    },
+    {
+      "file_id": "PA_E_0045763",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0045763.npz"
+    },
+    {
+      "file_id": "PA_E_0011408",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0011408.npz"
+    },
+    {
+      "file_id": "PA_E_0080813",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0080813.npz"
+    },
+    {
+      "file_id": "PA_E_0118178",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0118178.npz"
+    },
+    {
+      "file_id": "PA_E_0099468",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0099468.npz"
+    },
+    {
+      "file_id": "PA_E_0027922",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0027922.npz"
+    },
+    {
+      "file_id": "PA_E_0089304",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089304.npz"
+    },
+    {
+      "file_id": "PA_E_0040776",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0040776.npz"
+    },
+    {
+      "file_id": "PA_E_0073112",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0073112.npz"
+    },
+    {
+      "file_id": "PA_E_0119261",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119261.npz"
+    },
+    {
+      "file_id": "PA_E_0092731",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0092731.npz"
+    },
+    {
+      "file_id": "PA_E_0072151",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0072151.npz"
+    },
+    {
+      "file_id": "PA_E_0059123",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0059123.npz"
+    },
+    {
+      "file_id": "PA_E_0079356",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0079356.npz"
+    },
+    {
+      "file_id": "PA_E_0107544",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0107544.npz"
+    },
+    {
+      "file_id": "PA_E_0018299",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0018299.npz"
+    },
+    {
+      "file_id": "PA_E_0129076",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0129076.npz"
+    },
+    {
+      "file_id": "PA_E_0091073",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0091073.npz"
+    },
+    {
+      "file_id": "PA_E_0004911",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0004911.npz"
+    },
+    {
+      "file_id": "PA_E_0106377",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106377.npz"
+    },
+    {
+      "file_id": "PA_E_0076673",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0076673.npz"
+    },
+    {
+      "file_id": "PA_E_0066022",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0066022.npz"
+    },
+    {
+      "file_id": "PA_E_0099263",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0099263.npz"
+    },
+    {
+      "file_id": "PA_E_0006854",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0006854.npz"
+    },
+    {
+      "file_id": "PA_E_0038818",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0038818.npz"
+    },
+    {
+      "file_id": "PA_E_0019750",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0019750.npz"
+    },
+    {
+      "file_id": "PA_E_0106729",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106729.npz"
+    },
+    {
+      "file_id": "PA_E_0024900",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0024900.npz"
+    },
+    {
+      "file_id": "PA_E_0129281",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0129281.npz"
+    },
+    {
+      "file_id": "PA_E_0039183",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039183.npz"
+    },
+    {
+      "file_id": "PA_E_0058245",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0058245.npz"
+    },
+    {
+      "file_id": "PA_E_0077736",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0077736.npz"
+    },
+    {
+      "file_id": "PA_E_0023114",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0023114.npz"
+    },
+    {
+      "file_id": "PA_E_0091960",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0091960.npz"
+    },
+    {
+      "file_id": "PA_E_0114042",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0114042.npz"
+    },
+    {
+      "file_id": "PA_E_0039324",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039324.npz"
+    },
+    {
+      "file_id": "PA_E_0118167",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0118167.npz"
+    },
+    {
+      "file_id": "PA_E_0100903",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0100903.npz"
+    },
+    {
+      "file_id": "PA_E_0057385",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0057385.npz"
+    },
+    {
+      "file_id": "PA_E_0070768",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0070768.npz"
+    },
+    {
+      "file_id": "PA_E_0034275",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0034275.npz"
+    },
+    {
+      "file_id": "PA_E_0122493",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0122493.npz"
+    },
+    {
+      "file_id": "PA_E_0065521",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0065521.npz"
+    },
+    {
+      "file_id": "PA_E_0122269",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0122269.npz"
+    },
+    {
+      "file_id": "PA_E_0136505",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0136505.npz"
+    },
+    {
+      "file_id": "PA_E_0062339",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0062339.npz"
+    },
+    {
+      "file_id": "PA_E_0054524",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054524.npz"
+    },
+    {
+      "file_id": "PA_E_0125177",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0125177.npz"
+    },
+    {
+      "file_id": "PA_E_0119161",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119161.npz"
+    },
+    {
+      "file_id": "PA_E_0105926",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105926.npz"
+    },
+    {
+      "file_id": "PA_E_0032874",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0032874.npz"
+    },
+    {
+      "file_id": "PA_E_0098441",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0098441.npz"
+    },
+    {
+      "file_id": "PA_E_0039355",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039355.npz"
+    },
+    {
+      "file_id": "PA_E_0061483",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0061483.npz"
+    },
+    {
+      "file_id": "PA_E_0119896",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119896.npz"
+    },
+    {
+      "file_id": "PA_E_0113287",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0113287.npz"
+    },
+    {
+      "file_id": "PA_E_0105050",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105050.npz"
+    },
+    {
+      "file_id": "PA_E_0103614",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0103614.npz"
+    },
+    {
+      "file_id": "PA_E_0025436",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0025436.npz"
+    },
+    {
+      "file_id": "PA_E_0083991",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0083991.npz"
+    },
+    {
+      "file_id": "PA_E_0114761",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0114761.npz"
+    },
+    {
+      "file_id": "PA_E_0112003",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0112003.npz"
+    },
+    {
+      "file_id": "PA_E_0005184",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0005184.npz"
+    },
+    {
+      "file_id": "PA_E_0040494",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0040494.npz"
+    },
+    {
+      "file_id": "PA_E_0124094",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0124094.npz"
+    },
+    {
+      "file_id": "PA_E_0088648",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0088648.npz"
+    },
+    {
+      "file_id": "PA_E_0103378",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0103378.npz"
+    },
+    {
+      "file_id": "PA_E_0052260",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0052260.npz"
+    },
+    {
+      "file_id": "PA_E_0085698",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085698.npz"
+    },
+    {
+      "file_id": "PA_E_0050829",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0050829.npz"
+    },
+    {
+      "file_id": "PA_E_0118300",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0118300.npz"
+    },
+    {
+      "file_id": "PA_E_0040028",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0040028.npz"
+    },
+    {
+      "file_id": "PA_E_0077182",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0077182.npz"
+    },
+    {
+      "file_id": "PA_E_0102830",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0102830.npz"
+    },
+    {
+      "file_id": "PA_E_0010705",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010705.npz"
+    },
+    {
+      "file_id": "PA_E_0085777",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085777.npz"
+    },
+    {
+      "file_id": "PA_E_0100017",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0100017.npz"
+    },
+    {
+      "file_id": "PA_E_0121897",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0121897.npz"
+    },
+    {
+      "file_id": "PA_E_0010901",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010901.npz"
+    },
+    {
+      "file_id": "PA_E_0056104",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0056104.npz"
+    },
+    {
+      "file_id": "PA_E_0131938",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0131938.npz"
+    },
+    {
+      "file_id": "PA_E_0030969",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030969.npz"
+    },
+    {
+      "file_id": "PA_E_0123875",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0123875.npz"
+    },
+    {
+      "file_id": "PA_E_0107286",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0107286.npz"
+    },
+    {
+      "file_id": "PA_E_0039174",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0039174.npz"
+    },
+    {
+      "file_id": "PA_E_0055553",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0055553.npz"
+    },
+    {
+      "file_id": "PA_E_0111515",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0111515.npz"
+    },
+    {
+      "file_id": "PA_E_0054597",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054597.npz"
+    },
+    {
+      "file_id": "PA_E_0059240",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0059240.npz"
+    },
+    {
+      "file_id": "PA_E_0070789",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0070789.npz"
+    },
+    {
+      "file_id": "PA_E_0047405",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0047405.npz"
+    },
+    {
+      "file_id": "PA_E_0000433",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0000433.npz"
+    },
+    {
+      "file_id": "PA_E_0105990",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105990.npz"
+    },
+    {
+      "file_id": "PA_E_0128932",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128932.npz"
+    },
+    {
+      "file_id": "PA_E_0018276",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0018276.npz"
+    },
+    {
+      "file_id": "PA_E_0122582",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0122582.npz"
+    },
+    {
+      "file_id": "PA_E_0054326",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0054326.npz"
+    },
+    {
+      "file_id": "PA_E_0009490",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0009490.npz"
+    },
+    {
+      "file_id": "PA_E_0062349",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0062349.npz"
+    },
+    {
+      "file_id": "PA_E_0130384",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0130384.npz"
+    },
+    {
+      "file_id": "PA_E_0105983",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105983.npz"
+    },
+    {
+      "file_id": "PA_E_0090741",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0090741.npz"
+    },
+    {
+      "file_id": "PA_E_0092001",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0092001.npz"
+    },
+    {
+      "file_id": "PA_E_0068989",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0068989.npz"
+    },
+    {
+      "file_id": "PA_E_0062100",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0062100.npz"
+    },
+    {
+      "file_id": "PA_E_0108950",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0108950.npz"
+    },
+    {
+      "file_id": "PA_E_0038700",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0038700.npz"
+    },
+    {
+      "file_id": "PA_E_0082692",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0082692.npz"
+    },
+    {
+      "file_id": "PA_E_0078650",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0078650.npz"
+    },
+    {
+      "file_id": "PA_E_0132184",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0132184.npz"
+    },
+    {
+      "file_id": "PA_E_0044170",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0044170.npz"
+    },
+    {
+      "file_id": "PA_E_0060795",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0060795.npz"
+    },
+    {
+      "file_id": "PA_E_0102944",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0102944.npz"
+    },
+    {
+      "file_id": "PA_E_0029147",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0029147.npz"
+    },
+    {
+      "file_id": "PA_E_0063265",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0063265.npz"
+    },
+    {
+      "file_id": "PA_E_0041304",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0041304.npz"
+    },
+    {
+      "file_id": "PA_E_0076701",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0076701.npz"
+    },
+    {
+      "file_id": "PA_E_0069010",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0069010.npz"
+    },
+    {
+      "file_id": "PA_E_0080092",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0080092.npz"
+    },
+    {
+      "file_id": "PA_E_0013031",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0013031.npz"
+    },
+    {
+      "file_id": "PA_E_0106810",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0106810.npz"
+    },
+    {
+      "file_id": "PA_E_0113196",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0113196.npz"
+    },
+    {
+      "file_id": "PA_E_0093136",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0093136.npz"
+    },
+    {
+      "file_id": "PA_E_0017875",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0017875.npz"
+    },
+    {
+      "file_id": "PA_E_0085067",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085067.npz"
+    },
+    {
+      "file_id": "PA_E_0119754",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0119754.npz"
+    },
+    {
+      "file_id": "PA_E_0015932",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0015932.npz"
+    },
+    {
+      "file_id": "PA_E_0011878",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0011878.npz"
+    },
+    {
+      "file_id": "PA_E_0079674",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0079674.npz"
+    },
+    {
+      "file_id": "PA_E_0117097",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0117097.npz"
+    },
+    {
+      "file_id": "PA_E_0017425",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0017425.npz"
+    },
+    {
+      "file_id": "PA_E_0055584",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0055584.npz"
+    },
+    {
+      "file_id": "PA_E_0130043",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0130043.npz"
+    },
+    {
+      "file_id": "PA_E_0069798",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0069798.npz"
+    },
+    {
+      "file_id": "PA_E_0103575",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0103575.npz"
+    },
+    {
+      "file_id": "PA_E_0105569",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0105569.npz"
+    },
+    {
+      "file_id": "PA_E_0016537",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0016537.npz"
+    },
+    {
+      "file_id": "PA_E_0085053",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0085053.npz"
+    },
+    {
+      "file_id": "PA_E_0131763",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0131763.npz"
+    },
+    {
+      "file_id": "PA_E_0061689",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0061689.npz"
+    },
+    {
+      "file_id": "PA_E_0098570",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0098570.npz"
+    },
+    {
+      "file_id": "PA_E_0037796",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0037796.npz"
+    },
+    {
+      "file_id": "PA_E_0128950",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0128950.npz"
+    },
+    {
+      "file_id": "PA_E_0077618",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0077618.npz"
+    },
+    {
+      "file_id": "PA_E_0114235",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0114235.npz"
+    },
+    {
+      "file_id": "PA_E_0102233",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0102233.npz"
+    },
+    {
+      "file_id": "PA_E_0044923",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0044923.npz"
+    },
+    {
+      "file_id": "PA_E_0031907",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0031907.npz"
+    },
+    {
+      "file_id": "PA_E_0131075",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0131075.npz"
+    },
+    {
+      "file_id": "PA_E_0010079",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0010079.npz"
+    },
+    {
+      "file_id": "PA_E_0089434",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089434.npz"
+    },
+    {
+      "file_id": "PA_E_0096557",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0096557.npz"
+    },
+    {
+      "file_id": "PA_E_0104193",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0104193.npz"
+    },
+    {
+      "file_id": "PA_E_0131506",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0131506.npz"
+    },
+    {
+      "file_id": "PA_E_0000785",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0000785.npz"
+    },
+    {
+      "file_id": "PA_E_0089465",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0089465.npz"
+    },
+    {
+      "file_id": "PA_E_0031038",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0031038.npz"
+    },
+    {
+      "file_id": "PA_E_0122211",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0122211.npz"
+    },
+    {
+      "file_id": "PA_E_0030234",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0030234.npz"
+    },
+    {
+      "file_id": "PA_E_0107563",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0107563.npz"
+    },
+    {
+      "file_id": "PA_E_0001775",
+      "domain": "PA",
+      "true_label": 1,
+      "true_label_str": "spoof",
+      "cache_path": "dataset/cache/eval_pa/PA_E_0001775.npz"
+    }
+  ]
+}

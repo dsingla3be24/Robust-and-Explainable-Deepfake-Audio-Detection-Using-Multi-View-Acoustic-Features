@@ -1,0 +1,2174 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-theme="sonic-glass">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robust and Explainable Deepfake Audio Detection Using Multi-View Acoustic Features</title>
+    
+    <!-- Three.js 3D Visualizer -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        studio: {
+                            950: '#060910',
+                            900: '#090D14',
+                            850: '#101724',
+                            800: '#141D2D',
+                            750: '#1B263B',
+                            700: '#24324D',
+                            600: '#324569'
+                        },
+                        electric: {
+                            cyan: '#00e5ff',
+                            violet: '#a855f7',
+                            indigo: '#4f46e5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome & Typography -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================================================
+           Theme System: 3 Genuinely Distinct Visual Concepts
+           1. Midnight Studio: Graphite black #090D14, raised charcoal panels, electric cyan #00e5ff
+           2. Sonic Glass: Cosmic navy #080B24, violet/cyan frosted glass cards, 3D sculptural hero
+           3. Precision Lab: Clean clinical off-white #f8f9fc, slate borders, restrained indigo #4f46e5
+           ========================================================================== */
+
+        :root, [data-theme="midnight"] {
+            --theme-name: "Midnight Studio";
+            --bg-canvas: #090D14;
+            --bg-canvas-gradient: radial-gradient(ellipse 90% 60% at 50% -10%, rgba(0, 229, 255, 0.12), transparent 70%),
+                                  radial-gradient(ellipse 60% 40% at 95% 85%, rgba(0, 229, 255, 0.06), transparent 60%),
+                                  linear-gradient(180deg, #090D14 0%, #060910 100%);
+            --panel-bg: linear-gradient(165deg, rgba(18, 23, 34, 0.98) 0%, rgba(14, 18, 28, 0.99) 100%);
+            --panel-elevated: #161c29;
+            --panel-border: rgba(0, 229, 255, 0.22);
+            --panel-border-hover: rgba(0, 229, 255, 0.55);
+            --panel-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+            --accent-primary: #00e5ff;
+            --accent-primary-text: #00e5ff;
+            --accent-secondary: #00b4d8;
+            --accent-glow: rgba(0, 229, 255, 0.35);
+            --text-heading: #ffffff;
+            --text-body: #e2e8f0;
+            --text-muted: #94a3b8;
+            --text-subtle: #64748b;
+            --deck-surface: #0c101a;
+            --deck-border: #1e2638;
+            --transport-accent: #00e5ff;
+            --badge-bg: rgba(0, 229, 255, 0.12);
+            --badge-border: rgba(0, 229, 255, 0.35);
+            --badge-text: #67e8f9;
+            --meter-lit: #00e5ff;
+            --meter-dim: #162438;
+            --btn-action-bg: linear-gradient(135deg, #00e5ff 0%, #0099cc 60%, #0077aa 100%);
+            --btn-action-text: #050812;
+            --btn-action-shadow: 0 4px 22px rgba(0, 229, 255, 0.45);
+        }
+
+        [data-theme="sonic-glass"] {
+            --theme-name: "Sonic Glass";
+            --bg-canvas: #080B24;
+            --bg-canvas-gradient: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(168, 85, 247, 0.22), transparent 70%),
+                                  radial-gradient(ellipse 65% 45% at 90% 70%, rgba(34, 211, 238, 0.15), transparent 60%),
+                                  radial-gradient(ellipse 55% 40% at 10% 85%, rgba(124, 58, 237, 0.16), transparent 50%),
+                                  linear-gradient(180deg, #080B24 0%, #050616 100%);
+            --panel-bg: linear-gradient(150deg, rgba(20, 27, 65, 0.65) 0%, rgba(13, 18, 48, 0.75) 100%);
+            --panel-elevated: rgba(28, 38, 88, 0.75);
+            --panel-border: rgba(168, 85, 247, 0.32);
+            --panel-border-hover: rgba(34, 211, 238, 0.65);
+            --panel-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.8), 0 0 35px rgba(168, 85, 247, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            --accent-primary: #a855f7;
+            --accent-primary-text: #c084fc;
+            --accent-secondary: #22d3ee;
+            --accent-glow: rgba(168, 85, 247, 0.45);
+            --text-heading: #ffffff;
+            --text-body: #f1f5f9;
+            --text-muted: #cbd5e1;
+            --text-subtle: #818cf8;
+            --deck-surface: rgba(11, 15, 38, 0.82);
+            --deck-border: rgba(168, 85, 247, 0.28);
+            --transport-accent: #c084fc;
+            --badge-bg: rgba(168, 85, 247, 0.2);
+            --badge-border: rgba(168, 85, 247, 0.5);
+            --badge-text: #d8b4fe;
+            --meter-lit: #c084fc;
+            --meter-dim: #251b47;
+            --btn-action-bg: linear-gradient(135deg, #a855f7 0%, #7c3aed 50%, #06b6d4 100%);
+            --btn-action-text: #ffffff;
+            --btn-action-shadow: 0 4px 26px rgba(168, 85, 247, 0.5);
+        }
+
+        [data-theme="precision-lab"] {
+            --theme-name: "Precision Lab";
+            --bg-canvas: #f8f9fc;
+            --bg-canvas-gradient: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(79, 70, 229, 0.06), transparent 70%),
+                                  linear-gradient(180deg, #f8f9fc 0%, #eef2f6 100%);
+            --panel-bg: #ffffff;
+            --panel-elevated: #f1f5f9;
+            --panel-border: #cbd5e1;
+            --panel-border-hover: #4f46e5;
+            --panel-shadow: 0 10px 30px -6px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
+            --accent-primary: #4f46e5;
+            --accent-primary-text: #4338ca;
+            --accent-secondary: #0284c7;
+            --accent-glow: rgba(79, 70, 229, 0.2);
+            --text-heading: #0f172a;
+            --text-body: #334155;
+            --text-muted: #64748b;
+            --text-subtle: #94a3b8;
+            --deck-surface: #f8fafc;
+            --deck-border: #e2e8f0;
+            --transport-accent: #4f46e5;
+            --badge-bg: rgba(79, 70, 229, 0.08);
+            --badge-border: rgba(79, 70, 229, 0.3);
+            --badge-text: #4338ca;
+            --meter-lit: #4f46e5;
+            --meter-dim: #e2e8f0;
+            --btn-action-bg: linear-gradient(135deg, #4f46e5 0%, #4338ca 70%, #3730a3 100%);
+            --btn-action-text: #ffffff;
+            --btn-action-shadow: 0 4px 18px rgba(79, 70, 229, 0.3);
+        }
+
+        /* Base Typography & Background */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-canvas);
+            background-image: var(--bg-canvas-gradient);
+            background-attachment: fixed;
+            color: var(--text-body);
+            margin: 0;
+            overflow-x: hidden;
+            min-height: 100vh;
+            transition: background 0.35s ease, color 0.35s ease;
+        }
+
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-heading);
+        }
+
+        .font-mono-num {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Unified Card Styling with Theme Reactive Surfaces */
+        .studio-card {
+            background: var(--panel-bg);
+            border: 1px solid var(--panel-border);
+            box-shadow: var(--panel-shadow);
+            border-radius: 1.125rem;
+            position: relative;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .interactive-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--panel-border-hover);
+        }
+
+        /* DAW Deck Surfaces */
+        .daw-deck {
+            background-color: var(--deck-surface);
+            border: 1px solid var(--deck-border);
+            border-radius: 0.875rem;
+        }
+
+        /* Primary Action Button */
+        .btn-studio-action {
+            background: var(--btn-action-bg);
+            color: var(--btn-action-text);
+            font-weight: 700;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: var(--btn-action-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .btn-studio-action:hover:not(:disabled) {
+            transform: translateY(-1.5px);
+            filter: brightness(1.1);
+        }
+        .btn-studio-action:active:not(:disabled) {
+            transform: scale(0.97);
+        }
+        .btn-studio-action:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        button:active:not(:disabled) {
+            transform: scale(0.97);
+        }
+
+        *:focus-visible {
+            outline: 2px solid var(--accent-primary);
+            outline-offset: 2px;
+        }
+
+        /* Theme Switcher Segmented Control */
+        .theme-switcher-pill {
+            transition: all 0.2s ease;
+        }
+        .theme-switcher-pill[data-active="true"] {
+            background: var(--btn-action-bg);
+            color: var(--btn-action-text);
+            box-shadow: 0 2px 10px var(--accent-glow);
+            font-weight: 700;
+        }
+
+        /* Digital DAW 7-Segment Readout */
+        .daw-timecode {
+            letter-spacing: 0.08em;
+            text-shadow: 0 0 12px var(--accent-glow);
+        }
+
+        /* Peak Meter LED Bars */
+        .meter-led-bar {
+            background-color: var(--meter-dim);
+            transition: background-color 0.1s ease, box-shadow 0.1s ease;
+        }
+        .meter-led-bar.active-green {
+            background-color: #10b981;
+            box-shadow: 0 0 6px rgba(16, 185, 129, 0.8);
+        }
+        .meter-led-bar.active-yellow {
+            background-color: #f59e0b;
+            box-shadow: 0 0 6px rgba(245, 158, 11, 0.8);
+        }
+        .meter-led-bar.active-red {
+            background-color: #ef4444;
+            box-shadow: 0 0 8px rgba(239, 68, 68, 0.9);
+        }
+
+        /* Threshold Marker */
+        .threshold-indicator {
+            position: absolute;
+            top: -6px;
+            bottom: -6px;
+            width: 2px;
+            background-color: #ffffff;
+            z-index: 10;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.95);
+        }
+        .threshold-indicator::after {
+            content: 'Threshold τ';
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-bottom: 4px;
+            font-size: 0.62rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            white-space: nowrap;
+            background: var(--bg-canvas);
+            border: 1px solid var(--panel-border);
+            padding: 1px 6px;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Dynamic Glow Animations */
+        @keyframes pulseSecureStudio {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(16, 185, 129, 0.4), inset 0 0 12px rgba(16, 185, 129, 0.2);
+                border-color: rgba(16, 185, 129, 0.55);
+            }
+            50% { 
+                box-shadow: 0 0 45px rgba(16, 185, 129, 0.75), inset 0 0 24px rgba(16, 185, 129, 0.35);
+                border-color: rgba(16, 185, 129, 0.9);
+            }
+        }
+        @keyframes pulseAlertStudio {
+            0%, 100% { 
+                box-shadow: 0 0 24px rgba(244, 63, 94, 0.45), inset 0 0 16px rgba(244, 63, 94, 0.25);
+                border-color: rgba(244, 63, 94, 0.55);
+            }
+            50% { 
+                box-shadow: 0 0 52px rgba(244, 63, 94, 0.85), inset 0 0 28px rgba(244, 63, 94, 0.45);
+                border-color: rgba(244, 63, 94, 0.95);
+            }
+        }
+        .glow-secure { animation: pulseSecureStudio 2.2s ease-in-out infinite; }
+        .glow-alert { animation: pulseAlertStudio 1.8s ease-in-out infinite; }
+
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translateY(22px) scale(0.985); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-slide-up {
+            animation: slideUpFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Scan Line for Loading */
+        @keyframes scanSweep {
+            0% { top: 0%; opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { top: 100%; opacity: 0.7; }
+        }
+        .scan-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-primary), var(--accent-secondary), var(--accent-primary), transparent);
+            box-shadow: 0 0 14px var(--accent-primary);
+            animation: scanSweep 2s ease-in-out infinite alternate;
+            pointer-events: none;
+        }
+
+        /* Equalizer Bars */
+        @keyframes eqBounce {
+            0%, 100% { height: 6px; }
+            50% { height: 32px; }
+        }
+        .eq-bar {
+            width: 4px;
+            border-radius: 9999px;
+            background: linear-gradient(180deg, var(--accent-primary), var(--accent-secondary));
+            animation: eqBounce 0.9s ease-in-out infinite;
+        }
+        .eq-bar:nth-child(2) { animation-delay: 0.15s; }
+        .eq-bar:nth-child(3) { animation-delay: 0.30s; }
+        .eq-bar:nth-child(4) { animation-delay: 0.45s; }
+        .eq-bar:nth-child(5) { animation-delay: 0.20s; }
+        .eq-bar:nth-child(6) { animation-delay: 0.35s; }
+        .eq-bar:nth-child(7) { animation-delay: 0.10s; }
+
+        /* Toast Notifications */
+        @keyframes toastSlideIn {
+            from { opacity: 0; transform: translateX(110%) scale(0.92); }
+            to { opacity: 1; transform: translateX(0) scale(1); }
+        }
+        @keyframes toastSlideOut {
+            from { opacity: 1; transform: translateX(0) scale(1); }
+            to { opacity: 0; transform: translateX(110%) scale(0.92); }
+        }
+        .toast-enter { animation: toastSlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .toast-exit { animation: toastSlideOut 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .toast-card {
+            background: var(--panel-bg);
+            border: 1px solid var(--panel-border);
+            box-shadow: var(--panel-shadow);
+            border-radius: 0.875rem;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        /* Quick Jump Nav Pill */
+        .quick-jump-pill {
+            transition: all 0.2s ease;
+            background: var(--deck-surface);
+            border: 1px solid var(--deck-border);
+            color: var(--text-muted);
+        }
+        .quick-jump-pill:hover {
+            color: var(--accent-primary-text);
+            border-color: var(--panel-border-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Audio element style */
+        audio {
+            border-radius: 8px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            #upload-3d-waveform-container canvas {
+                display: none !important;
+            }
+            #upload-waveform-static {
+                display: flex !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen relative">
+
+<div class="relative z-10 w-full max-w-6xl mx-auto px-3 sm:px-4 py-4 sm:py-6 md:py-8">
+    
+    <!-- Studio Header & Theme Switcher Bar -->
+    <header class="mb-6 pb-5 border-b border-slate-800/80">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            
+            <!-- Brand / Deck Identification -->
+            <div class="flex items-start gap-3.5 min-w-0">
+                <span class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl shadow-lg flex-shrink-0 mt-0.5 border"
+                      style="background: var(--btn-action-bg); color: var(--btn-action-text); border-color: var(--panel-border);">
+                    <i class="fa-solid fa-wave-square"></i>
+                </span>
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="text-[0.68rem] font-bold tracking-widest uppercase px-2 py-0.5 rounded border"
+                              style="background: var(--badge-bg); color: var(--badge-text); border-color: var(--badge-border);">
+                            AUDIO FORENSICS &bull; MULTI-VIEW
+                        </span>
+                        <span class="text-[0.68rem] font-mono-num text-slate-400">CH-1 • 16.0 kHz MONO</span>
+                        <span id="active-theme-pill" class="text-[0.65rem] font-bold px-2 py-0.5 rounded bg-purple-950/60 text-purple-300 border border-purple-500/30">
+                            Sonic Glass Studio
+                        </span>
+                    </div>
+                    <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight leading-snug mt-1">
+                        Robust and Explainable Deepfake Audio Detection Using Multi-View Acoustic Features
+                    </h1>
+                    <p class="hidden" style="display: none;">
+                        Music-studio acoustic workbench • Foundation model deepfake forensics • Live 3D waveform
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Studio Monitor Controls & Engine Status -->
+            <div class="flex items-center gap-2.5 self-start md:self-auto">
+                <button id="sound-toggle-btn" type="button" aria-pressed="true" 
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border shadow-sm transition cursor-pointer"
+                        style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-body);">
+                    <i id="sound-toggle-icon" class="fa-solid fa-volume-high" style="color: var(--accent-primary);"></i>
+                    <span id="sound-toggle-label">Audio FX: ON</span>
+                </button>
+                <span id="model-badge" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border shadow-inner"
+                      style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">
+                    <i class="fa-solid fa-microchip" style="color: var(--accent-primary);"></i>
+                    <span id="model-name-text">V5 Balanced</span>
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Model Architecture & Operating Threshold Selector Rack -->
+    <section class="studio-card interactive-card p-4 sm:p-5 mb-6" aria-label="Detection Architecture & Threshold Rack">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border"
+                          style="background: var(--badge-bg); color: var(--badge-text); border-color: var(--badge-border);">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </span>
+                    <label for="model-selector" class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent-primary-text);">
+                        Inference Architecture &amp; Calibrated Operating Threshold:
+                    </label>
+                </div>
+                <p id="model-desc-text" class="text-xs max-w-xl leading-relaxed" style="color: var(--text-muted);">
+                    Recommended: Pretrained Wav2Vec2 representations with multi-corpus balanced replay compensation (Dev threshold: 0.6800).
+                </p>
+            </div>
+            <div class="flex items-center gap-3 self-start md:self-auto w-full md:w-auto max-w-full">
+                <select id="model-selector" 
+                        class="w-full md:w-auto max-w-full text-xs font-bold rounded-xl px-3.5 py-2.5 shadow-sm focus:outline-none transition cursor-pointer border truncate"
+                        style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-heading);">
+                    <option value="v5_balanced" selected>V5 Balanced (Wav2Vec2 - Threshold: 0.6800)</option>
+                    <option value="v5_orig">V5 Original (Wav2Vec2 - Threshold: 0.7300)</option>
+                    <option value="v4">V4 Fusion (Baseline - Threshold: 0.7659)</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Error Banner -->
+    <div id="error-banner" class="hidden mb-6 p-4 rounded-xl bg-rose-950/80 border border-rose-500/40 text-rose-200 text-sm flex items-start justify-between shadow-lg" role="alert">
+        <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-exclamation text-rose-400 text-base mt-0.5"></i>
+            <div>
+                <strong class="font-semibold text-rose-100">Unable to process audio recording:</strong>
+                <p id="error-message" class="text-rose-300 text-xs mt-0.5">Invalid or corrupted audio file.</p>
+            </div>
+        </div>
+        <button id="dismiss-error-btn" type="button" class="text-rose-400 hover:text-rose-200 p-1 rounded-lg cursor-pointer" aria-label="Dismiss error">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- Upload & Studio Transport Deck (with Visible Illuminated 3D Waveform) -->
+    <section id="upload-section" class="studio-card interactive-card p-5 md:p-6 mb-8" aria-labelledby="upload-heading">
+        
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3.5">
+            <div>
+                <h2 id="upload-heading" class="text-lg font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-compact-disc" style="color: var(--accent-primary);"></i>
+                    Audio Ingest &amp; Studio Transport Deck
+                </h2>
+                <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+                    Upload or drag an audio specimen (.wav, .flac, or .mp3) to inspect spectral acoustics and analyze authenticity.
+                </p>
+            </div>
+            <span class="text-[0.68rem] font-mono-num px-2.5 py-1 rounded-md self-start sm:self-auto border"
+                  style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-muted);">
+                Studio Transport: Ready
+            </span>
+        </div>
+
+        <!-- Visible Animated 3D Waveform Hero Stage (Three.js with studio lighting & static fallback) -->
+        <div id="upload-3d-waveform-container" 
+             class="w-full relative rounded-2xl overflow-hidden mb-4 shadow-inner border"
+             style="background: var(--deck-surface); border-color: var(--deck-border); height: 180px;">
+            
+            <!-- Three.js Canvas -->
+            <canvas id="upload-3d-waveform" class="w-full h-full block cursor-grab active:cursor-grabbing"></canvas>
+            
+            <!-- Static Waveform Fallback (for prefers-reduced-motion or WebGL fallback) -->
+            <div id="upload-waveform-static" class="hidden w-full h-full p-4 items-center justify-center">
+                <svg class="w-full h-28 stroke-cyan-400/80 fill-none" viewBox="0 0 600 100">
+                    <path d="M0,50 L40,50 L65,25 L90,75 L115,35 L140,65 L165,15 L190,85 L215,40 L240,60 L280,50 L320,20 L350,80 L380,30 L420,70 L460,45 L520,55 L600,50" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <!-- 3D Waveform Overlay HUD Badges -->
+            <div class="absolute bottom-2.5 left-3 pointer-events-none text-[0.68rem] font-mono-num flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full animate-pulse" style="background-color: var(--accent-primary);"></span>
+                <span style="color: var(--text-muted);">Sculptural 3D Audio Ribbon • Realtime Interactive Oscillations</span>
+            </div>
+            <div class="absolute top-2.5 right-3 pointer-events-none text-[0.65rem] font-mono-num px-2 py-0.5 rounded border"
+                 style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">
+                WebGL 3D Core: Active
+            </div>
+        </div>
+
+        <!-- Drag & Drop Ingest Zone -->
+        <div id="dropzone" 
+             tabindex="0" 
+             role="button" 
+             aria-label="Choose audio file to upload"
+             class="border-2 border-dashed rounded-2xl p-6 sm:p-7 text-center cursor-pointer transition-all duration-200 relative overflow-hidden group"
+             style="border-color: var(--panel-border); background: var(--deck-surface);">
+            <input type="file" id="file-input" class="hidden" accept=".wav,.flac,.mp3" aria-hidden="true">
+            <div class="flex flex-col items-center justify-center gap-2 pointer-events-none relative z-10">
+                <span class="w-14 h-14 rounded-2xl border flex items-center justify-center text-2xl group-hover:scale-110 transition-transform shadow-inner"
+                      style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--accent-primary);">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </span>
+                <p id="dropzone-prompt" class="font-bold text-sm mt-1" style="color: var(--text-heading);">
+                    Choose Audio File <span style="color: var(--text-muted); font-weight: normal;">or drag &amp; drop onto transport</span>
+                </p>
+                <p class="text-xs" style="color: var(--text-muted);">
+                    Supported audio formats: WAV, FLAC, MP3 (16 kHz mono recommended for standard pipeline)
+                </p>
+            </div>
+        </div>
+
+        <!-- Tactical Audio Transport Deck & Specimen Control -->
+        <div id="file-meta-box" class="hidden mt-5 pt-4 border-t flex flex-col gap-4" style="border-color: var(--deck-border);">
+            
+            <!-- Specimen Info & DAW Hardware Controls -->
+            <div class="daw-deck p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                
+                <!-- Specimen Badge -->
+                <div class="flex items-center gap-3.5 min-w-0">
+                    <div class="w-11 h-11 rounded-xl border flex items-center justify-center text-lg flex-shrink-0"
+                         style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--accent-primary);">
+                        <i class="fa-solid fa-file-audio"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                            <span id="specimen-format-badge" class="text-[0.65rem] font-bold uppercase px-1.5 py-0.5 rounded border font-mono-num"
+                                  style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">
+                                WAV
+                            </span>
+                            <p id="selected-filename" class="font-bold text-sm truncate max-w-xs sm:max-w-md" style="color: var(--text-heading);">
+                                specimen.wav
+                            </p>
+                        </div>
+                        <p id="selected-filesize" class="text-xs font-mono-num mt-0.5" style="color: var(--text-muted);">
+                            Size: -- • Specimen Loaded
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Digital DAW Timecode & Transport Play/Pause Scrub -->
+                <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+                    
+                    <!-- Timecode Display -->
+                    <div class="px-3 py-1.5 rounded-lg border font-mono-num flex items-center gap-1.5"
+                         style="background: var(--bg-canvas); border-color: var(--deck-border);">
+                        <span id="daw-current-time" class="daw-timecode text-base font-bold" style="color: var(--accent-primary);">
+                            00:00.00
+                        </span>
+                        <span class="text-xs text-slate-500">/</span>
+                        <span id="daw-total-time" class="text-xs text-slate-400">
+                            00:04.00
+                        </span>
+                    </div>
+
+                    <!-- Transport Play/Pause Button -->
+                    <button id="transport-play-btn" type="button" 
+                            class="w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold border transition cursor-pointer"
+                            style="background: var(--btn-action-bg); color: var(--btn-action-text); border-color: rgba(255, 255, 255, 0.25);"
+                            aria-label="Play or pause audio playback">
+                        <i id="transport-play-icon" class="fa-solid fa-play"></i>
+                    </button>
+
+                    <!-- Native Audio Preview Element (hidden logic driver) -->
+                    <audio id="audio-player" class="hidden" preload="metadata"></audio>
+
+                    <!-- Timeline Scrubber -->
+                    <div class="flex-1 sm:w-48 flex items-center">
+                        <input id="audio-scrubber" type="range" min="0" max="100" value="0" step="0.1"
+                               class="w-full h-1.5 rounded-lg cursor-pointer accent-cyan-400"
+                               aria-label="Audio timeline scrub bar">
+                    </div>
+
+                    <!-- Replace File Button -->
+                    <button id="replace-file-btn" type="button" 
+                            class="text-xs font-semibold px-3 py-2 rounded-xl border transition cursor-pointer whitespace-nowrap"
+                            style="background: var(--bg-canvas); border-color: var(--deck-border); color: var(--text-body);">
+                        <i class="fa-solid fa-repeat mr-1"></i> Replace File
+                    </button>
+                </div>
+
+                <!-- Stereo Peak LED dB Meter Simulation -->
+                <div class="flex items-center gap-2 self-start lg:self-auto border-t lg:border-t-0 pt-2 lg:pt-0" 
+                     style="border-color: var(--deck-border);" aria-label="Stereo dB Peak Meter">
+                    <span class="text-[0.62rem] font-mono-num font-bold text-slate-400">METER</span>
+                    <div class="flex flex-col gap-1">
+                        <!-- Channel Left -->
+                        <div class="flex items-center gap-0.5" id="meter-ch-l">
+                            <span class="text-[0.58rem] font-mono-num text-slate-500 w-2.5">L</span>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-30"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-24"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-18"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-12"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-6"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-3"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="0"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="clip"></div>
+                        </div>
+                        <!-- Channel Right -->
+                        <div class="flex items-center gap-0.5" id="meter-ch-r">
+                            <span class="text-[0.58rem] font-mono-num text-slate-500 w-2.5">R</span>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-30"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-24"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-18"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-12"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-6"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="-3"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="0"></div>
+                            <div class="w-1.5 h-3 rounded-xs meter-led-bar" data-db="clip"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Analyze Trigger Row -->
+            <div id="action-btn-row" class="flex items-center justify-end gap-3 pt-2">
+                <button id="analyze-btn" type="button" class="btn-studio-action px-8 py-3 rounded-xl text-sm flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Analyze Audio Authenticity</span>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Honest DAW Loading State (Live Timer & Stages) -->
+    <div id="loading-section" class="hidden studio-card p-8 sm:p-10 text-center my-8 relative overflow-hidden" role="status" aria-live="polite">
+        <!-- Holographic Scanner Line -->
+        <div class="scan-line"></div>
+        
+        <div class="flex flex-col items-center justify-center gap-4 py-3 relative z-10">
+            <!-- 7-Band Studio Equalizer -->
+            <div class="relative w-28 h-24 rounded-2xl border flex items-center justify-center shadow-inner overflow-hidden"
+                 style="background: var(--deck-surface); border-color: var(--panel-border);">
+                <div class="absolute inset-0 opacity-20 animate-pulse" style="background-color: var(--accent-primary);"></div>
+                <div class="flex items-end gap-1.5 h-10 z-10">
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                    <div class="eq-bar"></div>
+                </div>
+            </div>
+            
+            <div class="space-y-1.5">
+                <h3 id="loading-heading" class="text-lg sm:text-xl font-bold tracking-tight flex items-center justify-center gap-2">
+                    <span>Forensic Inference Pipeline</span>
+                    <span class="inline-block w-2.5 h-2.5 rounded-full animate-ping" style="background-color: var(--accent-primary);"></span>
+                </h3>
+                <p id="loading-text" class="text-xs sm:text-sm max-w-md mx-auto leading-relaxed" style="color: var(--text-muted);">
+                    Executing signal decomposition, representation projection, and threshold evaluation…
+                </p>
+                <div class="pt-2 flex items-center justify-center gap-2.5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border"
+                          style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">
+                        <i class="fa-solid fa-circle-nodes animate-spin" style="animation-duration: 3s; color: var(--accent-primary);"></i>
+                        <span id="loading-stage">16 kHz Resampling &amp; Filtering</span>
+                    </span>
+                    <span class="text-slate-600">•</span>
+                    <span class="text-xs font-mono-num font-medium" id="loading-timer" style="color: var(--text-muted);">
+                        0.0s elapsed
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Master Section -->
+    <main id="result-section" class="hidden space-y-6">
+        
+        <!-- Master Verdict Card -->
+        <div class="studio-card p-5 md:p-6">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6" style="border-color: var(--deck-border);">
+                
+                <!-- Verdict Header Block -->
+                <div class="flex items-start gap-4">
+                    <div id="prediction-icon-wrapper" 
+                         class="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0 transition-all duration-300 border">
+                        <i id="prediction-icon" class="fa-solid fa-microphone-lines"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="text-xs font-bold uppercase tracking-wider" style="color: var(--text-muted);">
+                                CLASSIFICATION VERDICT:
+                            </span>
+                            <span id="verdict-model-tag" class="text-[0.68rem] px-2 py-0.5 rounded font-mono-num border"
+                                  style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--accent-primary-text);">
+                                V5 Balanced
+                            </span>
+                            <!-- Relative Margin Delta Badge -->
+                            <span id="verdict-delta-tag" class="hidden" style="display: none !important;"></span>
+                        </div>
+                        <h2 id="prediction-title" class="text-2xl md:text-3xl font-extrabold tracking-tight mt-1">
+                            PREDICTED GENUINE (HUMAN / BONAFIDE)
+                        </h2>
+                        <p id="prediction-expl-text" class="text-xs mt-1 flex items-center gap-1.5" style="color: var(--text-muted);">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Acoustic dynamics and spectral continuity consistent with authentic human vocal tract articulation.</span>
+                        </p>
+                        
+                        <!-- Quick Replay Controls in Result View -->
+                        <div class="mt-3 flex items-center gap-3">
+                            <span class="text-xs font-medium" style="color: var(--text-muted);">Specimen Replay:</span>
+                            <audio id="audio-player-result" controls class="h-8 w-56 outline-none" aria-label="Audio playback"></audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Uncalibrated Spoof Score & Operating Threshold Card -->
+                <div class="lg:w-1/2 flex flex-col gap-2.5 p-4 rounded-xl border" 
+                     style="background: var(--deck-surface); border-color: var(--deck-border);">
+                    <div class="flex items-center justify-between text-xs">
+                        <span class="font-bold" style="color: var(--text-heading);">Model Spoof Score:</span>
+                        <span id="fused-score-text" class="font-mono-num font-bold text-xl" style="color: var(--text-heading);">
+                            0.0%
+                        </span>
+                    </div>
+
+                    <!-- Fused Bar with Visual Threshold Marker -->
+                    <div class="relative w-full h-4 rounded-full border overflow-visible mt-2.5 mb-1"
+                         style="background: var(--bg-canvas); border-color: var(--deck-border);">
+                        <div id="fused-bar-fill" class="h-full rounded-full transition-all duration-500 bg-emerald-500" style="width: 0%;"></div>
+                        <div id="fused-threshold-marker" class="threshold-indicator" style="left: 68.00%;"></div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-[0.7rem] font-mono-num" style="color: var(--text-muted);">
+                        <span>0% (Human Decision Margin)</span>
+                        <span id="threshold-readout" class="font-bold" style="color: var(--accent-primary-text);">
+                            Threshold: 0.6800 (68.0%)
+                        </span>
+                        <span>100% (Spoof Margin)</span>
+                    </div>
+
+                    <p class="text-[0.68rem] mt-0.5 leading-snug" style="color: var(--text-subtle);">
+                        Decision rule: Spoof score &ge; operating threshold &rarr; Predicted Spoof; otherwise &rarr; Predicted Genuine.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Architecture Breakdown & Scope Info (Hidden) -->
+            <div class="hidden" style="display: none;">
+                <div class="pt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    
+                    <div class="p-3.5 rounded-xl border" style="background: var(--deck-surface); border-color: var(--deck-border);">
+                        <div class="flex items-center justify-between text-xs mb-1.5">
+                            <span class="font-semibold" style="color: var(--text-body);">Branch A: Neural Encoder</span>
+                            <span id="branch-cnn-score" class="font-mono-num font-bold" style="color: var(--accent-primary-text);">0.0%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full overflow-hidden border" style="background: var(--bg-canvas); border-color: var(--deck-border);">
+                            <div id="branch-cnn-bar" class="h-full rounded-full" style="width: 0%; background-color: var(--accent-primary);"></div>
+                        </div>
+                        <p id="branch-cnn-desc" class="text-[0.68rem] mt-1.5" style="color: var(--text-subtle);">
+                            768-dim temporal contextual embeddings
+                        </p>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl border" style="background: var(--deck-surface); border-color: var(--deck-border);">
+                        <div class="flex items-center justify-between text-xs mb-1.5">
+                            <span class="font-semibold" style="color: var(--text-body);">Decision Margin (Δ)</span>
+                            <span id="branch-feat-score" class="font-mono-num font-bold text-emerald-400">-0.584</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full overflow-hidden border" style="background: var(--bg-canvas); border-color: var(--deck-border);">
+                            <div id="branch-feat-bar" class="h-full bg-emerald-500 rounded-full" style="width: 15%;"></div>
+                        </div>
+                        <p id="branch-feat-desc" class="text-[0.68rem] mt-1.5" style="color: var(--text-subtle);">
+                            Distance from operating threshold
+                        </p>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl border flex flex-col justify-between" style="background: var(--deck-surface); border-color: var(--deck-border);">
+                        <div>
+                            <div class="flex items-center justify-between text-xs mb-1.5">
+                                <span class="font-semibold" style="color: var(--text-body);">Pipeline Calibration</span>
+                                <span id="branch-alpha-val" class="font-mono-num font-bold" style="color: var(--text-heading);">Replay-Weighted</span>
+                            </div>
+                            <p class="text-[0.68rem] mt-1.5" style="color: var(--text-subtle);">
+                                Calibrated exclusively on multi-corpus dev set to minimize false positives.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Dual-Scope Duration Analysis Banner -->
+                <div class="mt-4 p-3.5 rounded-xl border text-xs flex items-start gap-2.5"
+                     style="background: var(--badge-bg); border-color: var(--badge-border);">
+                    <i class="fa-solid fa-circle-info mt-0.5 flex-shrink-0 text-sm" style="color: var(--accent-primary);"></i>
+                    <div class="space-y-1">
+                        <p class="leading-relaxed" style="color: var(--text-body);">
+                            <strong class="font-semibold" style="color: var(--text-heading);">Analysis Context Scope:</strong>
+                            Model neural backbone evaluates a <strong>4.0-second context window</strong> (resampled to 16 kHz).
+                            Acoustic features are analyzed across both the 4.0s window and full recording.
+                        </p>
+                        <p class="text-[0.72rem] pt-0.5 flex flex-wrap items-center gap-x-3 gap-y-1" style="color: var(--text-muted);">
+                            <span>Recording total: <strong id="meta-orig-duration" class="font-mono-num font-semibold text-slate-200">--</strong></span>
+                            <span>&bull;</span>
+                            <span>Evaluated context window: <strong id="meta-analysis-duration" class="font-mono-num font-semibold text-slate-200">4.00s</strong></span>
+                            <span>&bull;</span>
+                            <span>Sample rate: <strong id="meta-sample-rate" class="font-mono-num font-semibold text-slate-200">16,000 Hz</strong></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Sticky Quick Navigation Jump Bar -->
+        <div class="sticky top-3 z-30 studio-card py-2.5 px-4 shadow-xl flex items-center justify-between gap-3 overflow-x-auto">
+            <span class="text-xs font-bold flex items-center gap-1.5 whitespace-nowrap" style="color: var(--text-heading);">
+                <i class="fa-solid fa-layer-group" style="color: var(--accent-primary);"></i>
+                <span>Forensic Workbench:</span>
+            </span>
+            <div class="flex items-center gap-2 overflow-x-auto">
+                <a href="#card-waveform" class="quick-jump-pill px-3 py-1 rounded-lg text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+                    <i class="fa-solid fa-wave-square" style="color: var(--accent-primary);"></i> 1. Waveform
+                </a>
+                <a href="#card-spectrogram" class="quick-jump-pill px-3 py-1 rounded-lg text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+                    <i class="fa-solid fa-chart-waterfall text-sky-400"></i> 2. Spectrogram
+                </a>
+                <a href="#card-heatmap" class="quick-jump-pill px-3 py-1 rounded-lg text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+                    <i class="fa-solid fa-fire text-amber-400"></i> 3. Grad-CAM Spectrogram
+                </a>
+                <a href="#card-shap" class="quick-jump-pill px-3 py-1 rounded-lg text-xs font-semibold whitespace-nowrap flex items-center gap-1.5">
+                    <i class="fa-solid fa-diagram-project text-teal-400"></i> 4. SHAP Attributions
+                </a>
+            </div>
+        </div>
+
+        <!-- Stacked Technical Visualizations -->
+
+        <!-- Figure 1: Time-Domain Amplitude Oscillogram -->
+        <div id="card-waveform" class="studio-card p-5 md:p-6 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b text-xs" style="border-color: var(--deck-border);">
+                <div>
+                    <h3 class="text-base font-bold flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border"
+                              style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">1</span>
+                        Figure 1: Time-Domain Amplitude Oscillogram s(t)
+                    </h3>
+                    <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+                        Amplitude variations and sound pressure envelope across the 4.0-second analysis window
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 self-start sm:self-auto">
+                    <span class="font-mono-num text-xs px-2.5 py-1 rounded border"
+                          style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-muted);">
+                        fs = 16,000 Hz • Window = 4.0s
+                    </span>
+                    <button type="button" class="zoom-img-btn text-xs px-2.5 py-1 rounded border cursor-pointer" 
+                            style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--accent-primary-text);"
+                            data-target="img-waveform" aria-label="Expand waveform image">
+                        <i class="fa-solid fa-expand mr-1"></i> Expand
+                    </button>
+                </div>
+            </div>
+            <div class="rounded-2xl border p-3 flex justify-center cursor-pointer zoom-trigger" 
+                 style="background: var(--bg-canvas); border-color: var(--deck-border);" data-target="img-waveform">
+                <img id="img-waveform" src="" alt="Time-domain amplitude waveform oscillogram" class="max-h-[420px] w-auto max-w-full object-contain rounded-lg">
+            </div>
+            <div class="p-4 rounded-xl border text-xs leading-relaxed" style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-body);">
+                <p>
+                    <strong style="color: var(--text-heading);">Acoustic Interpretation:</strong> 
+                    Illustrates physical sound pressure variations across the 4.0s context window. Natural vocal speech displays dynamic energy modulation, pauses, and consonant crest transitions.
+                    <em>Waveform envelope provides descriptive physical context, not definitive proof of voice authenticity.</em>
+                </p>
+            </div>
+        </div>
+
+        <!-- Figure 2: Log-Mel Frequency Spectrogram -->
+        <div id="card-spectrogram" class="studio-card p-5 md:p-6 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b text-xs" style="border-color: var(--deck-border);">
+                <div>
+                    <h3 class="text-base font-bold flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border"
+                              style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">2</span>
+                        Figure 2: Log-Mel Frequency Spectrogram (0 – 8,000 Hz)
+                    </h3>
+                    <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+                        Time-frequency energy representation mapped across 128 psychoacoustic mel filterbanks
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 self-start sm:self-auto">
+                    <span class="font-mono-num text-xs px-2.5 py-1 rounded border"
+                          style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-muted);">
+                        128 Mel Bins • n_fft = 1024 • hop = 256
+                    </span>
+                    <button type="button" class="zoom-img-btn text-xs px-2.5 py-1 rounded border cursor-pointer" 
+                            style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--accent-primary-text);"
+                            data-target="img-spectrogram" aria-label="Expand spectrogram image">
+                        <i class="fa-solid fa-expand mr-1"></i> Expand
+                    </button>
+                </div>
+            </div>
+            <div class="rounded-2xl border p-3 flex justify-center cursor-pointer zoom-trigger" 
+                 style="background: var(--bg-canvas); border-color: var(--deck-border);" data-target="img-spectrogram">
+                <img id="img-spectrogram" src="" alt="Log-mel frequency spectrogram representation" class="max-h-[420px] w-auto max-w-full object-contain rounded-lg">
+            </div>
+            <div class="p-4 rounded-xl border text-xs leading-relaxed" style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-body);">
+                <p>
+                    <strong style="color: var(--text-heading);">Acoustic Interpretation:</strong> 
+                    Shows harmonic spectral distributions across the 0–8,000 Hz vocal frequency range. Natural speech exhibits clear formant bands and vertical pitch striations, whereas synthetic voice models often leave phase discontinuities, robotic harmonic smearing, or unnatural high-frequency roll-off.
+                </p>
+            </div>
+        </div>
+
+        <!-- Figure 3: Grad-CAM Spectrogram -->
+        <div id="card-heatmap" class="studio-card p-5 md:p-6 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b text-xs" style="border-color: var(--deck-border);">
+                <div>
+                    <h3 id="heatmap-title-text" class="text-base font-bold flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border"
+                              style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">3</span>
+                        Figure 3: Grad-CAM Spectrogram (Time-Frequency Attention Overlay)
+                    </h3>
+                    <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+                        Time-frequency activation heatmap overlaid directly on psychoacoustic log-mel spectrogram filterbanks
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 self-start sm:self-auto">
+                    <span id="heatmap-meta-text" class="font-mono-num text-xs px-2.5 py-1 rounded border"
+                          style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-muted);">
+                        Grad-CAM Spectrogram • 0 – 8,000 Hz
+                    </span>
+                    <button type="button" class="zoom-img-btn text-xs px-2.5 py-1 rounded border cursor-pointer" 
+                            style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--accent-primary-text);"
+                            data-target="img-heatmap" aria-label="Expand Grad-CAM spectrogram image">
+                        <i class="fa-solid fa-expand mr-1"></i> Expand
+                    </button>
+                </div>
+            </div>
+            <div class="rounded-2xl border p-3 flex justify-center cursor-pointer zoom-trigger" 
+                 style="background: var(--bg-canvas); border-color: var(--deck-border);" data-target="img-heatmap">
+                <img id="img-heatmap" src="" alt="Grad-CAM Spectrogram - Neural activation overlay across time-frequency filterbanks" class="max-h-[420px] w-auto max-w-full object-contain rounded-lg">
+            </div>
+            <!-- Heatmap Gradient Legend -->
+            <div class="flex items-center justify-center gap-3 text-[0.72rem] pt-1" style="color: var(--text-muted);">
+                <span>Low Neural Attention / Energy (Cool / Blue)</span>
+                <div class="w-44 h-2.5 rounded-full bg-gradient-to-r from-blue-600 via-emerald-400 to-red-500 border border-slate-700 shadow-sm"></div>
+                <span>High Neural Attention / Energy (Warm / Red)</span>
+            </div>
+            <div class="p-4 rounded-xl border text-xs leading-relaxed" style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-body);">
+                <p id="heatmap-explanation-text">
+                    <strong style="color: var(--text-heading);">Grad-CAM Spectrogram Interpretation:</strong> 
+                    Projects neural class activations directly over the time-frequency spectrogram filterbanks (0 – 8,000 Hz). Warm regions (red/yellow) indicate peak neural attention and acoustic energy density evaluated during authenticity classification.
+                </p>
+            </div>
+        </div>
+
+        <!-- Figure 4: SHAP Feature Attributions (Guaranteed Visible Decision Breakdown) -->
+        <div id="card-shap" class="studio-card p-5 md:p-6 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b text-xs" style="border-color: var(--deck-border);">
+                <div>
+                    <h3 class="text-base font-bold flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border"
+                              style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">4</span>
+                        Figure 4: SHAP Feature Attributions (Decision Breakdown)
+                    </h3>
+                    <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+                        Shapley additive explanations for 92 handcrafted acoustic descriptors
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 self-start sm:self-auto">
+                    <span class="font-mono-num text-xs px-2.5 py-1 rounded border"
+                          style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-muted);">
+                        92 Acoustic Descriptors • Decision Breakdown
+                    </span>
+                    <button type="button" class="zoom-img-btn text-xs px-2.5 py-1 rounded border cursor-pointer" 
+                            style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--accent-primary-text);"
+                            data-target="img-shap" aria-label="Expand SHAP image">
+                        <i class="fa-solid fa-expand mr-1"></i> Expand
+                    </button>
+                </div>
+            </div>
+            <div class="rounded-2xl border p-3 flex justify-center cursor-pointer zoom-trigger min-h-[220px] items-center" 
+                 style="background: var(--bg-canvas); border-color: var(--deck-border);" data-target="img-shap">
+                <img id="img-shap" src="" alt="SHAP decision plot for 92 acoustic descriptors" class="max-h-[460px] w-auto max-w-full object-contain rounded-lg block">
+            </div>
+            <div class="p-4 rounded-xl border text-xs leading-relaxed" style="background: var(--deck-surface); border-color: var(--deck-border); color: var(--text-body);">
+                <p>
+                    <strong style="color: var(--text-heading);">Plain-Language Explanation:</strong> 
+                    Visualizes how acoustic descriptors (jitter, shimmer, spectral rolloff, MFCCs, HNR) pushed the feature branch prediction relative to the training background. 
+                    Features pushing right increased the spoof probability; features pushing left supported authentic human characteristics.
+                    <em>Explains internal model decision pathways, not ground-truth voice authenticity.</em>
+                </p>
+            </div>
+        </div>
+
+        <!-- Bottom Action Deck: Analyze Another Audio -->
+        <div id="card-bottom-actions" class="studio-card p-6 shadow-xl flex items-center justify-center border"
+             style="background: var(--deck-surface); border-color: var(--deck-border);">
+            <div class="flex items-center justify-center w-full">
+                <button id="reanalyze-bottom-btn" type="button" 
+                        class="reanalyze-trigger btn-studio-action px-8 py-3.5 rounded-xl text-sm font-bold flex items-center justify-center gap-2.5 cursor-pointer shadow-lg hover:shadow-cyan-500/20 active:scale-95 transition-all">
+                    <i class="fa-solid fa-arrow-rotate-left"></i>
+                    <span>Analyze Another Audio</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Transparent Neutral Demo Disclaimer Banner (Hidden) -->
+        <footer class="hidden" style="display: none;">
+            <p>
+                <strong>Illustrative UI Data &bull; Ethical AI Disclosure:</strong> 
+                Model scores indicate probabilistic classification confidence against calibrated empirical thresholds. This system does not issue legal certificates or claim absolute ground truth. Intended as an explainable decision-support forensic tool.
+            </p>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- Technical Figure Zoom Modal -->
+<div id="image-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Expanded technical figure">
+    <div class="relative max-w-5xl w-full border rounded-2xl p-4 shadow-2xl flex flex-col items-center"
+         style="background: var(--panel-bg); border-color: var(--panel-border);">
+        <div class="w-full flex items-center justify-between pb-3 border-b" style="border-color: var(--deck-border);">
+            <span id="modal-caption" class="text-sm font-bold" style="color: var(--text-heading);">Expanded Technical Figure</span>
+            <button id="close-modal-btn" type="button" class="p-1 rounded-lg text-lg transition cursor-pointer text-slate-400 hover:text-white" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="p-4 w-full flex justify-center">
+            <img id="modal-img" src="" alt="Expanded figure" class="max-h-[75vh] w-auto max-w-full object-contain rounded-xl">
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification Container -->
+<div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full pointer-events-none" aria-live="polite"></div>
+
+<script>
+    // =========================================================================
+    // 1. Theme Management (Sonic Glass Cosmic Permanent Theme)
+    // =========================================================================
+    const ThemeManager = {
+        currentTheme: 'sonic-glass',
+        
+        init() {
+            this.applyTheme('sonic-glass', false);
+        },
+
+        applyTheme(theme = 'sonic-glass', triggerSound = false) {
+            this.currentTheme = 'sonic-glass';
+            localStorage.setItem('voiceguard_theme', 'sonic-glass');
+            document.documentElement.setAttribute('data-theme', 'sonic-glass');
+
+            const activePill = document.getElementById('active-theme-pill');
+            if (activePill) activePill.innerText = 'Sonic Glass Studio';
+
+            // Update 3D Waveform Ribbon Colors and Lights
+            if (window.__updateThreeTheme) {
+                window.__updateThreeTheme('sonic-glass');
+            }
+        }
+    };
+
+    // =========================================================================
+    // 2. Visible Illuminated 3D Waveform Visualizer (Three.js with studio lighting)
+    // =========================================================================
+    (function initThreeWaveform() {
+        const container = document.getElementById('upload-3d-waveform-container');
+        const canvas = document.getElementById('upload-3d-waveform');
+        const staticFallback = document.getElementById('upload-waveform-static');
+        if (!container || !canvas) return;
+
+        // Check prefers-reduced-motion
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) {
+            canvas.style.display = 'none';
+            if (staticFallback) staticFallback.style.display = 'flex';
+            return;
+        }
+
+        // Check WebGL availability
+        let gl;
+        try {
+            gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+        } catch (e) {
+            gl = null;
+        }
+        if (!gl || typeof THREE === 'undefined') {
+            console.warn("WebGL or Three.js unavailable, falling back to static SVG");
+            canvas.style.display = 'none';
+            if (staticFallback) staticFallback.style.display = 'flex';
+            return;
+        }
+
+        let renderer, scene, camera, ribbonMesh, wireframeMesh;
+        let ambientLight, keyLight, fillLight, pointLight;
+        let width = container.clientWidth;
+        let height = container.clientHeight;
+        let clock = new THREE.Clock();
+        let mouseX = 0, mouseY = 0;
+        let targetRotX = 0.12, targetRotY = 0;
+        let isAudioLoaded = false;
+        let isPlaying = false;
+        let excitation = 1.0;
+
+        try {
+            // Three.js Scene Setup
+            scene = new THREE.Scene();
+            camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 100);
+            camera.position.set(0, 0, 7.5);
+
+            renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+            renderer.setSize(width, height);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+            // Studio Lighting System (Brilliantly Lit - No Black Voids!)
+            ambientLight = new THREE.AmbientLight(0xffffff, 0.85);
+            scene.add(ambientLight);
+
+            keyLight = new THREE.DirectionalLight(0x00e5ff, 2.2);
+            keyLight.position.set(5, 6, 8);
+            scene.add(keyLight);
+
+            fillLight = new THREE.DirectionalLight(0x38bdf8, 1.4);
+            fillLight.position.set(-6, -4, 6);
+            scene.add(fillLight);
+
+            pointLight = new THREE.PointLight(0x00e5ff, 1.2, 20);
+            pointLight.position.set(0, 0, 3);
+            scene.add(pointLight);
+
+            // Construct 3D Parametric Ribbon Geometry
+            const segX = 70;
+            const segY = 14;
+            const planeGeo = new THREE.PlaneGeometry(10, 2.2, segX, segY);
+
+            // Material: Vibrant Metallic Standard with Emissive Edge Glow
+            const ribbonMat = new THREE.MeshStandardMaterial({
+                color: 0x00e5ff,
+                roughness: 0.22,
+                metalness: 0.55,
+                emissive: 0x004466,
+                emissiveIntensity: 0.45,
+                side: THREE.DoubleSide
+            });
+
+            ribbonMesh = new THREE.Mesh(planeGeo, ribbonMat);
+            scene.add(ribbonMesh);
+
+            // Layered Lattice Wireframe Mesh for DAW Aesthetic
+            const wireMat = new THREE.MeshBasicMaterial({
+                color: 0x67e8f9,
+                wireframe: true,
+                transparent: true,
+                opacity: 0.35
+            });
+            wireframeMesh = new THREE.Mesh(planeGeo, wireMat);
+            ribbonMesh.add(wireframeMesh);
+
+            // Initial rotation for high-tech perspective
+            ribbonMesh.rotation.x = 0.35;
+            ribbonMesh.rotation.y = -0.15;
+
+            // Interactive mouse tracking
+            container.addEventListener('mousemove', (e) => {
+                const rect = container.getBoundingClientRect();
+                mouseX = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+                mouseY = -(((e.clientY - rect.top) / rect.height) * 2 - 1);
+                targetRotY = mouseX * 0.45;
+                targetRotX = 0.35 - mouseY * 0.35;
+            }, { passive: true });
+
+            container.addEventListener('mouseleave', () => {
+                targetRotX = 0.35;
+                targetRotY = 0;
+            }, { passive: true });
+
+            // Responsive Resizing
+            function onResize() {
+                if (!container || !renderer || !camera) return;
+                width = container.clientWidth;
+                height = container.clientHeight;
+                camera.aspect = width / height;
+                camera.updateProjectionMatrix();
+                renderer.setSize(width, height);
+            }
+            window.addEventListener('resize', onResize, { passive: true });
+
+            // Theme Color Synchronizer for 3D Lighting & Materials
+            window.__updateThreeTheme = function(theme) {
+                if (!ribbonMat || !wireMat || !keyLight) return;
+                if (theme === 'midnight') {
+                    ribbonMat.color.setHex(0x00e5ff);
+                    ribbonMat.emissive.setHex(0x003344);
+                    wireMat.color.setHex(0x67e8f9);
+                    keyLight.color.setHex(0x00e5ff);
+                    fillLight.color.setHex(0x0284c7);
+                    pointLight.color.setHex(0x00e5ff);
+                } else if (theme === 'sonic-glass') {
+                    ribbonMat.color.setHex(0xa855f7);
+                    ribbonMat.emissive.setHex(0x3b0764);
+                    wireMat.color.setHex(0x22d3ee);
+                    keyLight.color.setHex(0xa855f7);
+                    fillLight.color.setHex(0x22d3ee);
+                    pointLight.color.setHex(0xc084fc);
+                } else if (theme === 'precision-lab') {
+                    ribbonMat.color.setHex(0x4f46e5);
+                    ribbonMat.emissive.setHex(0x1e1b4b);
+                    wireMat.color.setHex(0x818cf8);
+                    keyLight.color.setHex(0x4f46e5);
+                    fillLight.color.setHex(0x0ea5e9);
+                    pointLight.color.setHex(0x6366f1);
+                }
+            };
+            window.__updateThreeTheme(ThemeManager.currentTheme);
+
+            // Audio Excitation Hook
+            window.__setWaveformAudioState = function(loaded, playing = false) {
+                isAudioLoaded = loaded;
+                isPlaying = playing;
+                excitation = playing ? 2.5 : (loaded ? 1.6 : 1.0);
+            };
+
+            // Main 3D Animation Render Loop
+            function animate() {
+                requestAnimationFrame(animate);
+                if (document.hidden) return;
+
+                const elapsed = clock.getElapsedTime();
+
+                // Smooth perspective rotation dampening
+                ribbonMesh.rotation.x += (targetRotX - ribbonMesh.rotation.x) * 0.05;
+                ribbonMesh.rotation.y += (targetRotY - ribbonMesh.rotation.y) * 0.05;
+
+                // Deform vertices with harmonic oscillation math
+                const pos = planeGeo.attributes.position;
+                const count = pos.count;
+
+                for (let i = 0; i < count; i++) {
+                    const u = pos.getX(i);
+                    const v = pos.getY(i);
+
+                    // Taper envelope at ribbon borders
+                    const envX = Math.cos((u / 5.0) * (Math.PI * 0.5));
+                    const env = Math.max(0, envX);
+
+                    const wave1 = Math.sin(u * 1.5 + elapsed * 2.2) * 0.42;
+                    const wave2 = Math.cos(u * 2.8 - elapsed * 1.6 + v * 1.2) * 0.22;
+                    const wave3 = Math.sin(u * 0.8 + elapsed * 1.1) * 0.30;
+
+                    const zVal = (wave1 + wave2 + wave3) * env * excitation;
+                    pos.setZ(i, zVal);
+                }
+                pos.needsUpdate = true;
+                planeGeo.computeVertexNormals();
+
+                renderer.render(scene, camera);
+            }
+            animate();
+
+        } catch (err) {
+            console.error("Three.js initialization failed:", err);
+            canvas.style.display = 'none';
+            if (staticFallback) staticFallback.style.display = 'flex';
+        }
+    })();
+
+    // =========================================================================
+    // 3. Web Audio API Synthesizer Sound Manager
+    // =========================================================================
+    class SoundEffectsManager {
+        constructor() {
+            this.ctx = null;
+            this.enabled = localStorage.getItem('voiceguard_audio_fx') !== 'false';
+            this.initContext = this.initContext.bind(this);
+            ['pointerdown', 'keydown'].forEach(evt => {
+                window.addEventListener(evt, this.initContext, { once: true, passive: true });
+            });
+        }
+
+        initContext() {
+            if (!this.ctx) {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (AudioCtx) this.ctx = new AudioCtx();
+            }
+            if (this.ctx && this.ctx.state === 'suspended') {
+                this.ctx.resume();
+            }
+        }
+
+        ensureContext() {
+            this.initContext();
+            return this.ctx && this.ctx.state === 'running';
+        }
+
+        toggle() {
+            this.enabled = !this.enabled;
+            localStorage.setItem('voiceguard_audio_fx', this.enabled ? 'true' : 'false');
+            if (this.enabled) this.playClick();
+            return this.enabled;
+        }
+
+        playClick() {
+            if (!this.enabled || !this.ensureContext()) return;
+            try {
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(1400, now);
+                osc.frequency.exponentialRampToValueAtTime(380, now + 0.035);
+                gain.gain.setValueAtTime(0.08, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.035);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start(now);
+                osc.stop(now + 0.036);
+            } catch (e) {
+                console.warn('Audio click error:', e);
+            }
+        }
+
+        playScanSweep() {
+            if (!this.enabled || !this.ensureContext()) return;
+            try {
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, now);
+                osc.frequency.exponentialRampToValueAtTime(840, now + 0.16);
+                gain.gain.setValueAtTime(0.07, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.18);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start(now);
+                osc.stop(now + 0.19);
+            } catch (e) {
+                console.warn('Audio scan sweep error:', e);
+            }
+        }
+
+        playHumanChime() {
+            if (!this.enabled || !this.ensureContext()) return;
+            try {
+                const notes = [523.25, 659.25, 783.99, 1046.50];
+                const startTime = this.ctx.currentTime + 0.04;
+                notes.forEach((freq, idx) => {
+                    const noteTime = startTime + idx * 0.09;
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, noteTime);
+                    gain.gain.setValueAtTime(0.001, noteTime);
+                    gain.gain.linearRampToValueAtTime(0.12, noteTime + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, noteTime + 0.55);
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+                    osc.start(noteTime);
+                    osc.stop(noteTime + 0.56);
+                });
+            } catch (e) {
+                console.warn('Audio human chime error:', e);
+            }
+        }
+
+        playDeepfakeAlert() {
+            if (!this.enabled || !this.ensureContext()) return;
+            try {
+                const startTime = this.ctx.currentTime + 0.04;
+                [0, 0.22].forEach(pulseOffset => {
+                    const pTime = startTime + pulseOffset;
+                    const osc1 = this.ctx.createOscillator();
+                    const osc2 = this.ctx.createOscillator();
+                    const filter = this.ctx.createBiquadFilter();
+                    const gain = this.ctx.createGain();
+
+                    osc1.type = 'sawtooth';
+                    osc2.type = 'sawtooth';
+                    osc1.frequency.setValueAtTime(220, pTime);
+                    osc2.frequency.setValueAtTime(233, pTime);
+                    osc1.frequency.exponentialRampToValueAtTime(155, pTime + 0.18);
+                    osc2.frequency.exponentialRampToValueAtTime(165, pTime + 0.18);
+
+                    filter.type = 'lowpass';
+                    filter.frequency.setValueAtTime(750, pTime);
+                    filter.frequency.exponentialRampToValueAtTime(190, pTime + 0.18);
+                    filter.Q.setValueAtTime(4.2, pTime);
+
+                    gain.gain.setValueAtTime(0.001, pTime);
+                    gain.gain.linearRampToValueAtTime(0.14, pTime + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, pTime + 0.20);
+
+                    osc1.connect(filter);
+                    osc2.connect(filter);
+                    filter.connect(gain);
+                    gain.connect(this.ctx.destination);
+
+                    osc1.start(pTime);
+                    osc2.start(pTime);
+                    osc1.stop(pTime + 0.21);
+                    osc2.stop(pTime + 0.21);
+                });
+            } catch (e) {
+                console.warn('Audio deepfake alert error:', e);
+            }
+        }
+
+        playError() {
+            if (!this.enabled || !this.ensureContext()) return;
+            try {
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(160, now);
+                osc.frequency.setValueAtTime(110, now + 0.1);
+                gain.gain.setValueAtTime(0.10, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.26);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start(now);
+                osc.stop(now + 0.27);
+            } catch (e) {
+                console.warn('Audio error sound error:', e);
+            }
+        }
+    }
+
+    const soundManager = new SoundEffectsManager();
+
+    // =========================================================================
+    // 4. Toast Notification Manager
+    // =========================================================================
+    const ToastManager = {
+        container: null,
+        init() {
+            this.container = document.getElementById('toast-container');
+        },
+        show({ title, message, type = 'info', icon = 'circle-info', duration = 4000 }) {
+            if (!this.container) this.init();
+            if (!this.container) return;
+
+            const toast = document.createElement('div');
+            toast.className = 'toast-card p-3.5 flex items-start gap-3 toast-enter shadow-2xl border';
+            
+            let iconColor = 'color: var(--accent-primary);';
+            let iconBg = 'background: var(--badge-bg); border: 1px solid var(--badge-border);';
+            if (type === 'success') {
+                iconColor = 'color: #10b981;';
+                iconBg = 'background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4);';
+            } else if (type === 'danger') {
+                iconColor = 'color: #f43f5e;';
+                iconBg = 'background: rgba(244, 63, 94, 0.15); border: 1px solid rgba(244, 63, 94, 0.4);';
+            } else if (type === 'warning') {
+                iconColor = 'color: #f59e0b;';
+                iconBg = 'background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.4);';
+            }
+
+            toast.innerHTML = `
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 text-sm shadow-inner" style="${iconBg} ${iconColor}">
+                    <i class="fa-solid fa-${icon}"></i>
+                </div>
+                <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold leading-tight" style="color: var(--text-heading);">${title}</p>
+                    <p class="text-[0.72rem] mt-0.5 leading-snug" style="color: var(--text-muted);">${message}</p>
+                </div>
+                <button type="button" class="text-slate-400 hover:text-white p-1 rounded-md text-xs transition cursor-pointer" aria-label="Dismiss notification">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            `;
+
+            const closeBtn = toast.querySelector('button');
+            const dismiss = () => {
+                if (toast.classList.contains('toast-exit')) return;
+                toast.classList.remove('toast-enter');
+                toast.classList.add('toast-exit');
+                setTimeout(() => {
+                    if (toast.parentNode) toast.parentNode.removeChild(toast);
+                }, 260);
+            };
+
+            closeBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                soundManager.playClick();
+                dismiss();
+            });
+
+            this.container.appendChild(toast);
+            if (duration > 0) setTimeout(dismiss, duration);
+        }
+    };
+
+    // =========================================================================
+    // 5. Image Zoom / Expand Modal
+    // =========================================================================
+    const imageModal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const modalCaption = document.getElementById('modal-caption');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+
+    function openImageModal(imgSrc, captionText) {
+        if (!imageModal || !modalImg) return;
+        modalImg.src = imgSrc;
+        if (modalCaption) modalCaption.innerText = captionText || "Technical Figure";
+        imageModal.classList.remove('hidden');
+        soundManager.playClick();
+    }
+
+    function closeImageModal() {
+        if (!imageModal) return;
+        imageModal.classList.add('hidden');
+        if (modalImg) modalImg.src = '';
+        soundManager.playClick();
+    }
+
+    if (closeModalBtn) closeModalBtn.addEventListener('click', closeImageModal);
+    if (imageModal) {
+        imageModal.addEventListener('click', (e) => {
+            if (e.target === imageModal) closeImageModal();
+        });
+    }
+    window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && imageModal && !imageModal.classList.contains('hidden')) {
+            closeImageModal();
+        }
+    });
+
+    document.querySelectorAll('.zoom-trigger, .zoom-img-btn').forEach(trigger => {
+        trigger.addEventListener('click', () => {
+            const targetId = trigger.getAttribute('data-target');
+            const imgEl = document.getElementById(targetId);
+            if (imgEl && imgEl.src) openImageModal(imgEl.src, imgEl.alt);
+        });
+    });
+
+    // =========================================================================
+    // 6. Application State & DAW Audio Transport Logic
+    // =========================================================================
+    let selectedFile = null;
+    let isAnalyzing = false;
+    let currentModel = "v5_balanced";
+    let activeThreshold = 0.6800;
+    let activeThresholdPct = 68.00;
+    let activeModelName = "V5 Balanced (Wav2Vec2 Foundation Model)";
+    let loadingInterval = null;
+    let loadingStartTime = 0;
+    let currentObjectUrl = null;
+    let meterAnimInterval = null;
+
+    // Elements
+    const soundToggleBtn = document.getElementById('sound-toggle-btn');
+    const soundToggleIcon = document.getElementById('sound-toggle-icon');
+    const soundToggleLabel = document.getElementById('sound-toggle-label');
+
+    const modelSelector = document.getElementById('model-selector');
+    const modelDescText = document.getElementById('model-desc-text');
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('file-input');
+    const fileMetaBox = document.getElementById('file-meta-box');
+    const actionBtnRow = document.getElementById('action-btn-row');
+    const selectedFilename = document.getElementById('selected-filename');
+    const selectedFilesize = document.getElementById('selected-filesize');
+    const specimenFormatBadge = document.getElementById('specimen-format-badge');
+
+    // DAW Audio Transport Elements
+    const audioPlayer = document.getElementById('audio-player');
+    const transportPlayBtn = document.getElementById('transport-play-btn');
+    const transportPlayIcon = document.getElementById('transport-play-icon');
+    const audioScrubber = document.getElementById('audio-scrubber');
+    const dawCurrentTime = document.getElementById('daw-current-time');
+    const dawTotalTime = document.getElementById('daw-total-time');
+
+    const replaceFileBtn = document.getElementById('replace-file-btn');
+    const analyzeBtn = document.getElementById('analyze-btn');
+    const reanalyzeBtn = document.getElementById('reanalyze-btn');
+    const errorBanner = document.getElementById('error-banner');
+    const errorMessage = document.getElementById('error-message');
+    const dismissErrorBtn = document.getElementById('dismiss-error-btn');
+
+    const uploadSection = document.getElementById('upload-section');
+    const loadingSection = document.getElementById('loading-section');
+    const resultSection = document.getElementById('result-section');
+
+    function updateSoundToggleUI(enabled) {
+        if (soundToggleBtn) soundToggleBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        if (soundToggleIcon) {
+            soundToggleIcon.className = enabled ? 'fa-solid fa-volume-high' : 'fa-solid fa-volume-xmark text-slate-500';
+        }
+        if (soundToggleLabel) {
+            soundToggleLabel.innerText = enabled ? 'Audio FX: ON' : 'Audio FX: OFF';
+        }
+    }
+    updateSoundToggleUI(soundManager.enabled);
+
+    if (soundToggleBtn) {
+        soundToggleBtn.addEventListener('click', () => {
+            const isEnabled = soundManager.toggle();
+            updateSoundToggleUI(isEnabled);
+            ToastManager.show({
+                title: isEnabled ? "Studio Monitor Audio ON" : "Studio Audio FX Muted",
+                message: isEnabled ? "Synthesized UI feedback active." : "Sound feedback muted.",
+                type: isEnabled ? "info" : "warning",
+                icon: isEnabled ? "volume-high" : "volume-xmark"
+            });
+        });
+    }
+
+    function updateModelDescription(variant) {
+        if (variant === 'v5_balanced') {
+            modelDescText.innerText = "Recommended: Pretrained Wav2Vec2 representations with multi-corpus balanced replay compensation (Dev threshold: 0.6800).";
+        } else if (variant === 'v5_orig') {
+            modelDescText.innerText = "Frozen Wav2Vec2 candidate calibrated at 0.7300 on development data (+21.6 pp human recall, 53.3% replay recall).";
+        } else if (variant === 'v4') {
+            modelDescText.innerText = "Preserved Baseline: Late Fusion of Spectrogram CNN and 92 handcrafted features (Operating threshold: 0.7659).";
+        }
+    }
+
+    async function fetchModelInfo(variant = currentModel) {
+        try {
+            const res = await fetch(`/info?model_version=${encodeURIComponent(variant)}`);
+            if (res.ok) {
+                const info = await res.json();
+                if (info.threshold !== undefined) {
+                    activeThreshold = Number(info.threshold);
+                    activeThresholdPct = Number((activeThreshold * 100).toFixed(2));
+                    const threshFormatted = (info.threshold_formatted || activeThreshold.toFixed(4));
+                    document.getElementById('threshold-readout').innerText = `Threshold: ${threshFormatted} (${activeThresholdPct}%)`;
+                    const marker = document.getElementById('fused-threshold-marker');
+                    if (marker) marker.style.left = `${Math.min(100, Math.max(0, activeThresholdPct))}%`;
+                }
+                if (info.model_name) {
+                    activeModelName = info.model_name;
+                    document.getElementById('model-name-text').innerText = activeModelName.split(' ')[0] + ' ' + (activeModelName.split(' ')[1] || '');
+                }
+            }
+        } catch (e) {
+            console.warn("Using default model metadata:", e);
+        }
+    }
+    fetchModelInfo("v5_balanced");
+
+    if (modelSelector) {
+        modelSelector.addEventListener('change', (e) => {
+            soundManager.playClick();
+            currentModel = e.target.value;
+            updateModelDescription(currentModel);
+            fetchModelInfo(currentModel);
+            const selectedText = modelSelector.options[modelSelector.selectedIndex].text;
+            ToastManager.show({
+                title: "Model Architecture Switched",
+                message: selectedText,
+                type: "info",
+                icon: "microchip"
+            });
+        });
+    }
+
+    const modelBadge = document.getElementById('model-badge');
+    if (modelBadge && modelSelector) {
+        modelBadge.style.cursor = 'pointer';
+        modelBadge.title = 'Click to switch model architecture';
+        modelBadge.addEventListener('click', () => {
+            modelSelector.focus();
+            modelSelector.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+
+    // Format Seconds to DAW Timecode MM:SS.SS
+    function formatTimecode(sec) {
+        if (isNaN(sec) || sec < 0) return "00:00.00";
+        const mins = Math.floor(sec / 60);
+        const remSec = (sec % 60).toFixed(2);
+        return `${String(mins).padStart(2, '0')}:${remSec.padStart(5, '0')}`;
+    }
+
+    // Audio Playback & Transport Events
+    if (transportPlayBtn && audioPlayer) {
+        transportPlayBtn.addEventListener('click', () => {
+            soundManager.playClick();
+            if (audioPlayer.paused) {
+                audioPlayer.play().catch(e => console.warn("Audio playback prevented:", e));
+            } else {
+                audioPlayer.pause();
+            }
+        });
+
+        audioPlayer.addEventListener('play', () => {
+            if (transportPlayIcon) transportPlayIcon.className = "fa-solid fa-pause";
+            if (window.__setWaveformAudioState) window.__setWaveformAudioState(true, true);
+            startMeterAnimation();
+        });
+
+        audioPlayer.addEventListener('pause', () => {
+            if (transportPlayIcon) transportPlayIcon.className = "fa-solid fa-play";
+            if (window.__setWaveformAudioState) window.__setWaveformAudioState(true, false);
+            stopMeterAnimation();
+        });
+
+        audioPlayer.addEventListener('ended', () => {
+            if (transportPlayIcon) transportPlayIcon.className = "fa-solid fa-play";
+            if (window.__setWaveformAudioState) window.__setWaveformAudioState(true, false);
+            stopMeterAnimation();
+        });
+
+        audioPlayer.addEventListener('timeupdate', () => {
+            if (!isNaN(audioPlayer.duration) && audioPlayer.duration > 0) {
+                const progress = (audioPlayer.currentTime / audioPlayer.duration) * 100;
+                audioScrubber.value = progress;
+            }
+            dawCurrentTime.innerText = formatTimecode(audioPlayer.currentTime);
+        });
+
+        audioPlayer.addEventListener('loadedmetadata', () => {
+            dawTotalTime.innerText = formatTimecode(audioPlayer.duration);
+        });
+
+        audioScrubber.addEventListener('input', (e) => {
+            if (!isNaN(audioPlayer.duration) && audioPlayer.duration > 0) {
+                const seekTo = (e.target.value / 100) * audioPlayer.duration;
+                audioPlayer.currentTime = seekTo;
+                dawCurrentTime.innerText = formatTimecode(seekTo);
+            }
+        });
+    }
+
+    // Stereo Peak LED Meter Driver
+    function startMeterAnimation() {
+        if (meterAnimInterval) clearInterval(meterAnimInterval);
+        const leftBars = document.querySelectorAll('#meter-ch-l .meter-led-bar');
+        const rightBars = document.querySelectorAll('#meter-ch-r .meter-led-bar');
+
+        meterAnimInterval = setInterval(() => {
+            if (audioPlayer.paused) return;
+
+            // Compute dynamic musical levels
+            const levelL = Math.min(8, Math.floor(Math.random() * 7 + 1));
+            const levelR = Math.min(8, Math.floor(Math.random() * 7 + 1));
+
+            leftBars.forEach((bar, idx) => {
+                bar.className = 'w-1.5 h-3 rounded-xs meter-led-bar';
+                if (idx < levelL) {
+                    if (idx < 5) bar.classList.add('active-green');
+                    else if (idx < 7) bar.classList.add('active-yellow');
+                    else bar.classList.add('active-red');
+                }
+            });
+
+            rightBars.forEach((bar, idx) => {
+                bar.className = 'w-1.5 h-3 rounded-xs meter-led-bar';
+                if (idx < levelR) {
+                    if (idx < 5) bar.classList.add('active-green');
+                    else if (idx < 7) bar.classList.add('active-yellow');
+                    else bar.classList.add('active-red');
+                }
+            });
+        }, 90);
+    }
+
+    function stopMeterAnimation() {
+        if (meterAnimInterval) {
+            clearInterval(meterAnimInterval);
+            meterAnimInterval = null;
+        }
+        document.querySelectorAll('.meter-led-bar').forEach(bar => {
+            bar.className = 'w-1.5 h-3 rounded-xs meter-led-bar';
+        });
+    }
+
+    // File Dropzone Handling
+    dropzone.addEventListener('click', () => { 
+        soundManager.playClick();
+        fileInput.click(); 
+    });
+    dropzone.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            soundManager.playClick();
+            fileInput.click();
+        }
+    });
+
+    ['dragenter', 'dragover'].forEach(name => {
+        dropzone.addEventListener(name, (e) => {
+            e.preventDefault();
+            dropzone.style.borderColor = 'var(--accent-primary)';
+        });
+    });
+
+    ['dragleave', 'drop'].forEach(name => {
+        dropzone.addEventListener(name, (e) => {
+            e.preventDefault();
+            dropzone.style.borderColor = 'var(--panel-border)';
+        });
+    });
+
+    dropzone.addEventListener('drop', (e) => {
+        if (e.dataTransfer.files && e.dataTransfer.files.length) {
+            handleFileSelection(e.dataTransfer.files[0]);
+        }
+    });
+
+    fileInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files.length) {
+            handleFileSelection(e.target.files[0]);
+        }
+    });
+
+    replaceFileBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        soundManager.playClick();
+        fileInput.click();
+    });
+
+    dismissErrorBtn.addEventListener('click', () => {
+        soundManager.playClick();
+        errorBanner.classList.add('hidden');
+    });
+
+    function handleFileSelection(file) {
+        errorBanner.classList.add('hidden');
+        selectedFile = file;
+        selectedFilename.innerText = file.name;
+
+        const ext = file.name.split('.').pop().toUpperCase();
+        if (specimenFormatBadge) specimenFormatBadge.innerText = ext;
+
+        const sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+        selectedFilesize.innerText = `Size: ${sizeMb} MB • Specimen Ready`;
+
+        if (currentObjectUrl) {
+            URL.revokeObjectURL(currentObjectUrl);
+        }
+        currentObjectUrl = URL.createObjectURL(file);
+        audioPlayer.src = currentObjectUrl;
+
+        fileMetaBox.classList.remove('hidden');
+        actionBtnRow.classList.remove('hidden');
+
+        if (window.__setWaveformAudioState) {
+            window.__setWaveformAudioState(true, false);
+        }
+
+        soundManager.playClick();
+        ToastManager.show({
+            title: "Audio Specimen Ingested",
+            message: `${file.name} mounted onto transport deck.`,
+            type: "info",
+            icon: "file-audio"
+        });
+    }
+
+    // =========================================================================
+    // 7. Honest Loading State Telemetry
+    // =========================================================================
+    function startLoadingTelemetry() {
+        loadingStartTime = Date.now();
+        const stageEl = document.getElementById('loading-stage');
+        const timerEl = document.getElementById('loading-timer');
+        if (stageEl) stageEl.innerText = "16 kHz Resampling & Filtering";
+        if (timerEl) timerEl.innerText = "0.0s elapsed";
+
+        if (loadingInterval) clearInterval(loadingInterval);
+        loadingInterval = setInterval(() => {
+            const elapsedSec = ((Date.now() - loadingStartTime) / 1000).toFixed(1);
+            if (timerEl) timerEl.innerText = `${elapsedSec}s elapsed`;
+            if (stageEl) {
+                const sec = parseFloat(elapsedSec);
+                if (sec < 1.1) {
+                    stageEl.innerText = "16 kHz Resampling & Filtering";
+                } else if (sec < 2.5) {
+                    stageEl.innerText = "Latent Representation Projection";
+                } else {
+                    stageEl.innerText = "Calibrated Threshold Decision";
+                }
+            }
+        }, 100);
+    }
+
+    function stopLoadingTelemetry() {
+        if (loadingInterval) {
+            clearInterval(loadingInterval);
+            loadingInterval = null;
+        }
+    }
+
+    // Analyze Click Handler
+    analyzeBtn.addEventListener('click', async () => {
+        if (!selectedFile || isAnalyzing) return;
+        isAnalyzing = true;
+        analyzeBtn.disabled = true;
+        errorBanner.classList.add('hidden');
+
+        soundManager.playScanSweep();
+
+        uploadSection.classList.add('hidden');
+        loadingSection.classList.remove('hidden');
+        startLoadingTelemetry();
+
+        const formData = new FormData();
+        formData.append('file', selectedFile);
+
+        try {
+            const res = await fetch(`/analyze?model_version=${encodeURIComponent(currentModel)}`, { 
+                method: 'POST', 
+                body: formData 
+            });
+            const data = await res.json();
+
+            if (data.error) throw new Error(data.error);
+
+            stopLoadingTelemetry();
+            renderResults(data);
+
+            loadingSection.classList.add('hidden');
+            resultSection.classList.remove('hidden');
+            resultSection.classList.remove('animate-slide-up');
+            void resultSection.offsetWidth;
+            resultSection.classList.add('animate-slide-up');
+        } catch (err) {
+            console.error("Analysis error:", err);
+            stopLoadingTelemetry();
+            soundManager.playError();
+            errorMessage.innerText = err.message || "An unexpected error occurred while analyzing the audio file.";
+            errorBanner.classList.remove('hidden');
+
+            ToastManager.show({
+                title: "Inference Error",
+                message: err.message || "Failed to analyze audio specimen.",
+                type: "danger",
+                icon: "circle-exclamation"
+            });
+
+            loadingSection.classList.add('hidden');
+            uploadSection.classList.remove('hidden');
+        } finally {
+            isAnalyzing = false;
+            analyzeBtn.disabled = false;
+        }
+    });
+
+    // =========================================================================
+    // 8. Result Presentation & Multi-View Figures
+    // =========================================================================
+    function renderResults(data) {
+        const isSpoof = (data.verdict === 'FAKE' || data.verdict === 'AI VOICE');
+        const predTitle = document.getElementById('prediction-title');
+        const predIcon = document.getElementById('prediction-icon');
+        const predWrap = document.getElementById('prediction-icon-wrapper');
+        const predExpl = document.getElementById('prediction-expl-text');
+
+        predWrap.classList.remove('glow-secure', 'glow-alert');
+
+        const confNum = Number(data.confidence) || 0;
+        const m = data.metrics || {};
+        const thresh = Number(m.operating_threshold || activeThreshold);
+        const threshPct = Number((thresh * 100).toFixed(2));
+        const delta = (confNum / 100.0) - thresh;
+
+        const modelTagEl = document.getElementById('verdict-model-tag');
+        if (modelTagEl) {
+            modelTagEl.innerText = 'V4 Multi-View Fusion';
+        }
+
+        const deltaTag = document.getElementById('verdict-delta-tag');
+        if (deltaTag) {
+            deltaTag.style.display = 'none';
+            deltaTag.classList.add('hidden');
+        }
+
+        if (isSpoof) {
+            predTitle.innerText = "SPOOF / SYNTHETIC DETECTED";
+            predTitle.className = "text-2xl md:text-3xl font-extrabold text-rose-400 tracking-tight mt-1";
+            predIcon.className = "fa-solid fa-microphone-lines-slash";
+            predWrap.className = "w-16 h-16 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0 bg-rose-950/80 text-rose-400 border border-rose-500/40 glow-alert";
+
+            if (predExpl) {
+                predExpl.innerHTML = '<i class="fa-solid fa-microphone-lines-slash text-rose-400"></i><span>Spoof score exceeded operating threshold. Acoustic representations display synthetic neural artifacts or vocoder characteristics.</span>';
+            }
+
+            soundManager.playDeepfakeAlert();
+            ToastManager.show({
+                title: "Synthetic Audio Detected",
+                message: `Score ${confNum.toFixed(1)}% exceeded threshold (${threshPct}%).`,
+                type: "danger",
+                icon: "microphone-lines-slash",
+                duration: 5000
+            });
+        } else {
+            predTitle.innerText = "PREDICTED GENUINE (HUMAN / BONAFIDE)";
+            predTitle.className = "text-2xl md:text-3xl font-extrabold text-emerald-400 tracking-tight mt-1";
+            predIcon.className = "fa-solid fa-microphone-lines";
+            predWrap.className = "w-16 h-16 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0 bg-emerald-950/80 text-emerald-400 border border-emerald-500/40 glow-secure";
+
+            if (predExpl) {
+                predExpl.innerHTML = '<i class="fa-solid fa-microphone-lines text-emerald-400"></i><span>Spoof score below threshold. Spectral envelope and temporal acoustic features consistent with human speech.</span>';
+            }
+
+            soundManager.playHumanChime();
+            ToastManager.show({
+                title: "Human Voice Authenticity Verified",
+                message: `Score ${confNum.toFixed(1)}% safely below calibrated threshold (${threshPct}%).`,
+                type: "success",
+                icon: "microphone-lines",
+                duration: 5000
+            });
+        }
+
+        // Result Audio Player
+        const audioPlayerResult = document.getElementById('audio-player-result');
+        if (currentObjectUrl && audioPlayerResult) {
+            audioPlayerResult.src = currentObjectUrl;
+        }
+
+        // Fused Score & Bar
+        document.getElementById('fused-score-text').innerText = `${confNum.toFixed(1)}%`;
+
+        const fusedBar = document.getElementById('fused-bar-fill');
+        fusedBar.style.width = `${Math.min(100, Math.max(0, confNum))}%`;
+        fusedBar.className = isSpoof 
+            ? "h-full rounded-full transition-all duration-500 bg-rose-500" 
+            : "h-full rounded-full transition-all duration-500 bg-emerald-500";
+
+        // Threshold Display
+        document.getElementById('threshold-readout').innerText = `Threshold: ${thresh.toFixed(4)} (${threshPct}%)`;
+        const marker = document.getElementById('fused-threshold-marker');
+        if (marker) marker.style.left = `${Math.min(100, Math.max(0, threshPct))}%`;
+
+        // Sub-Branch Scores
+        const cnnScoreNum = (m.cnn_score_val !== undefined) ? Number(m.cnn_score_val) : (parseFloat(m.cnn_score) || 0);
+        document.getElementById('branch-cnn-score').innerText = `${cnnScoreNum.toFixed(1)}%`;
+        document.getElementById('branch-cnn-bar').style.width = `${Math.min(100, Math.max(0, cnnScoreNum))}%`;
+
+        const featScoreEl = document.getElementById('branch-feat-score');
+        const featBar = document.getElementById('branch-feat-bar');
+        if (featScoreEl && featBar) {
+            featScoreEl.innerText = delta.toFixed(3);
+            featBar.style.width = `${Math.min(100, Math.max(5, Math.abs(delta) * 100))}%`;
+            featBar.className = isSpoof ? "h-full bg-rose-500 rounded-full" : "h-full bg-emerald-500 rounded-full";
+        }
+
+        // Metadata & Scope
+        const meta = data.metadata || {};
+        const origDurEl = document.getElementById('meta-orig-duration');
+        if (origDurEl) origDurEl.innerText = (meta.original_duration_sec !== undefined) ? `${meta.original_duration_sec}s` : (meta.duration || '--');
+        
+        const anaDurEl = document.getElementById('meta-analysis-duration');
+        if (anaDurEl) anaDurEl.innerText = (meta.analysis_duration_sec !== undefined) ? `${meta.analysis_duration_sec}s` : '4.00s';
+
+        const sampleRateEl = document.getElementById('meta-sample-rate');
+        if (sampleRateEl) sampleRateEl.innerText = meta.sample_rate || '16,000 Hz';
+
+        // Update Technical Figures
+        if (data.waveform) document.getElementById('img-waveform').src = data.waveform;
+        if (data.spectrogram) document.getElementById('img-spectrogram').src = data.spectrogram;
+
+        // Figure 3: Grad-CAM Spectrogram
+        const imgHeatmap = document.getElementById('img-heatmap');
+        if (imgHeatmap && (data.gradcam_spectrogram || data.heatmap)) {
+            imgHeatmap.src = data.gradcam_spectrogram || data.heatmap;
+        }
+
+        const heatmapTitle = document.getElementById('heatmap-title-text');
+        const heatmapMeta = document.getElementById('heatmap-meta-text');
+        const heatmapExpl = document.getElementById('heatmap-explanation-text');
+
+        if (heatmapTitle) {
+            heatmapTitle.innerHTML = '<span class="w-6 h-6 rounded-lg flex items-center justify-center text-xs border" style="background: var(--badge-bg); border-color: var(--badge-border); color: var(--badge-text);">3</span> Figure 3: Grad-CAM Spectrogram (Time-Frequency Attention Overlay)';
+        }
+        if (heatmapMeta) {
+            heatmapMeta.innerText = "Grad-CAM Spectrogram • 0 – 8,000 Hz";
+        }
+        if (heatmapExpl) {
+            heatmapExpl.innerHTML = '<strong style="color: var(--text-heading);">Scientific Interpretation:</strong> Highlights the salient time-frequency regions in the log-mel spectrogram that most strongly influenced model neural activation. Warmer colors indicate higher model attention. <em>Grad-CAM reflects model internal attribution, not objective physical ground truth.</em>';
+        }
+
+        // Figure 4: SHAP Feature Attributions (Guaranteed Visible Decision Breakdown)
+        const imgShap = document.getElementById('img-shap');
+        if (imgShap && data.shap_plot) {
+            imgShap.src = data.shap_plot;
+            imgShap.classList.remove('hidden');
+        }
+    }
+
+    // Reanalyze / Process Another File (Supports both top link & prominent bottom action deck)
+    function handleReanalyze() {
+        if (typeof soundManager !== 'undefined' && soundManager.playClick) {
+            soundManager.playClick();
+        }
+        if (audioPlayer) audioPlayer.pause();
+        const apr = document.getElementById('audio-player-result');
+        if (apr) apr.pause();
+
+        resultSection.classList.add('hidden');
+        resultSection.classList.remove('animate-slide-up');
+        uploadSection.classList.remove('hidden');
+        uploadSection.classList.remove('animate-slide-up');
+        void uploadSection.offsetWidth;
+        uploadSection.classList.add('animate-slide-up');
+
+        // Smooth scroll back to top of workspace so user can select/drop a new file immediately
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.reanalyze-trigger').forEach(btn => {
+        btn.addEventListener('click', handleReanalyze);
+    });
+    if (reanalyzeBtn) {
+        reanalyzeBtn.addEventListener('click', handleReanalyze);
+    }
+    const reanalyzeBottomBtn = document.getElementById('reanalyze-bottom-btn');
+    if (reanalyzeBottomBtn) {
+        reanalyzeBottomBtn.addEventListener('click', handleReanalyze);
+    }
+
+    // Initialize Theme on startup
+    ThemeManager.init();
+</script>
+</body>
+</html>

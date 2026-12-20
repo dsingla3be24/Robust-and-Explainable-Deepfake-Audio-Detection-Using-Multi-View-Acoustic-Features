@@ -1,0 +1,40 @@
+{
+  "model": "Baseline V4 (Deployed)",
+  "threshold": 0.7658829414707353,
+  "LA": {
+    "auc": 0.9318719999999999,
+    "human_recall": 0.932,
+    "spoof_recall": 0.796,
+    "bal_acc": 0.8640000000000001,
+    "cm": {
+      "TN": 233,
+      "FP": 17,
+      "FN": 51,
+      "TP": 199
+    }
+  },
+  "PA": {
+    "auc": 0.8974880000000001,
+    "human_recall": 0.832,
+    "spoof_recall": 0.824,
+    "bal_acc": 0.828,
+    "cm": {
+      "TN": 208,
+      "FP": 42,
+      "FN": 44,
+      "TP": 206
+    }
+  },
+  "Combined": {
+    "auc": 0.9114400000000001,
+    "human_recall": 0.882,
+    "spoof_recall": 0.81,
+    "bal_acc": 0.8460000000000001,
+    "cm": {
+      "TN": 441,
+      "FP": 59,
+      "FN": 95,
+      "TP": 405
+    }
+  }
+}

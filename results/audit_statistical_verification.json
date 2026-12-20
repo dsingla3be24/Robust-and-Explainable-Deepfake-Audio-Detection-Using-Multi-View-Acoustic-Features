@@ -1,0 +1,557 @@
+{
+  "Combined (LA+PA)": {
+    "Cond 0 (V4 Base)": {
+      "auc": 0.8997,
+      "auc_ci_1000": [
+        0.8713,
+        0.9266
+      ],
+      "auc_ci_500": [
+        0.8693,
+        0.9275
+      ],
+      "eer": 19.4,
+      "threshold": 0.7659,
+      "confusion_matrix": {
+        "tn": 221,
+        "fp": 29,
+        "fn": 58,
+        "tp": 192
+      },
+      "human_total": 250,
+      "human_recall": 88.4,
+      "human_recall_ci": [
+        83.84,
+        91.8
+      ],
+      "spoof_total": 250,
+      "spoof_recall": 76.8,
+      "spoof_recall_ci": [
+        71.19,
+        81.6
+      ],
+      "human_false_alarms": 29,
+      "human_fa_rate": 11.6,
+      "human_fa_ci": [
+        8.2,
+        16.16
+      ],
+      "missed_spoofs": 58,
+      "missed_spoof_rate": 23.2,
+      "missed_spoof_ci": [
+        18.4,
+        28.81
+      ],
+      "balanced_acc": 82.6
+    },
+    "Cond 1 (V4+MW)": {
+      "auc": 0.8248,
+      "auc_ci_1000": [
+        0.7871,
+        0.8615
+      ],
+      "auc_ci_500": [
+        0.7872,
+        0.8609
+      ],
+      "eer": 27.2,
+      "threshold": 0.7843,
+      "confusion_matrix": {
+        "tn": 163,
+        "fp": 87,
+        "fn": 69,
+        "tp": 181
+      },
+      "human_total": 250,
+      "human_recall": 65.2,
+      "human_recall_ci": [
+        59.11,
+        70.83
+      ],
+      "spoof_total": 250,
+      "spoof_recall": 72.4,
+      "spoof_recall_ci": [
+        66.55,
+        77.57
+      ],
+      "human_false_alarms": 87,
+      "human_fa_rate": 34.8,
+      "human_fa_ci": [
+        29.17,
+        40.89
+      ],
+      "missed_spoofs": 69,
+      "missed_spoof_rate": 27.6,
+      "missed_spoof_ci": [
+        22.43,
+        33.45
+      ],
+      "balanced_acc": 68.8
+    },
+    "Cond 2 (V5 Aug)": {
+      "auc": 0.8171,
+      "auc_ci_1000": [
+        0.7806,
+        0.8545
+      ],
+      "auc_ci_500": [
+        0.7792,
+        0.8541
+      ],
+      "eer": 26.6,
+      "threshold": 0.4145,
+      "confusion_matrix": {
+        "tn": 230,
+        "fp": 20,
+        "fn": 112,
+        "tp": 138
+      },
+      "human_total": 250,
+      "human_recall": 92.0,
+      "human_recall_ci": [
+        87.97,
+        94.76
+      ],
+      "spoof_total": 250,
+      "spoof_recall": 55.2,
+      "spoof_recall_ci": [
+        49.0,
+        61.24
+      ],
+      "human_false_alarms": 20,
+      "human_fa_rate": 8.0,
+      "human_fa_ci": [
+        5.24,
+        12.03
+      ],
+      "missed_spoofs": 112,
+      "missed_spoof_rate": 44.8,
+      "missed_spoof_ci": [
+        38.76,
+        51.0
+      ],
+      "balanced_acc": 73.6
+    },
+    "Cond 3 (V5+MW)": {
+      "auc": 0.824,
+      "auc_ci_1000": [
+        0.7864,
+        0.8602
+      ],
+      "auc_ci_500": [
+        0.7858,
+        0.8608
+      ],
+      "eer": 26.0,
+      "threshold": 0.4358,
+      "confusion_matrix": {
+        "tn": 228,
+        "fp": 22,
+        "fn": 114,
+        "tp": 136
+      },
+      "human_total": 250,
+      "human_recall": 91.2,
+      "human_recall_ci": [
+        87.04,
+        94.12
+      ],
+      "spoof_total": 250,
+      "spoof_recall": 54.4,
+      "spoof_recall_ci": [
+        48.21,
+        60.46
+      ],
+      "human_false_alarms": 22,
+      "human_fa_rate": 8.8,
+      "human_fa_ci": [
+        5.88,
+        12.96
+      ],
+      "missed_spoofs": 114,
+      "missed_spoof_rate": 45.6,
+      "missed_spoof_ci": [
+        39.54,
+        51.79
+      ],
+      "balanced_acc": 72.8
+    },
+    "paired_v4_vs_v5_auc_diff": {
+      "diff": 0.0826,
+      "ci_95": [
+        0.0415,
+        0.1242
+      ]
+    }
+  },
+  "Logical Access (LA)": {
+    "Cond 0 (V4 Base)": {
+      "auc": 0.9291,
+      "auc_ci_1000": [
+        0.8988,
+        0.9582
+      ],
+      "auc_ci_500": [
+        0.8983,
+        0.9605
+      ],
+      "eer": 16.0,
+      "threshold": 0.7659,
+      "confusion_matrix": {
+        "tn": 119,
+        "fp": 6,
+        "fn": 25,
+        "tp": 100
+      },
+      "human_total": 125,
+      "human_recall": 95.2,
+      "human_recall_ci": [
+        89.92,
+        97.78
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 80.0,
+      "spoof_recall_ci": [
+        72.14,
+        86.07
+      ],
+      "human_false_alarms": 6,
+      "human_fa_rate": 4.8,
+      "human_fa_ci": [
+        2.22,
+        10.08
+      ],
+      "missed_spoofs": 25,
+      "missed_spoof_rate": 20.0,
+      "missed_spoof_ci": [
+        13.93,
+        27.86
+      ],
+      "balanced_acc": 87.6
+    },
+    "Cond 1 (V4+MW)": {
+      "auc": 0.8007,
+      "auc_ci_1000": [
+        0.7471,
+        0.8548
+      ],
+      "auc_ci_500": [
+        0.746,
+        0.8563
+      ],
+      "eer": 32.0,
+      "threshold": 0.7843,
+      "confusion_matrix": {
+        "tn": 87,
+        "fp": 38,
+        "fn": 45,
+        "tp": 80
+      },
+      "human_total": 125,
+      "human_recall": 69.6,
+      "human_recall_ci": [
+        61.05,
+        76.98
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 64.0,
+      "spoof_recall_ci": [
+        55.28,
+        71.88
+      ],
+      "human_false_alarms": 38,
+      "human_fa_rate": 30.4,
+      "human_fa_ci": [
+        23.02,
+        38.95
+      ],
+      "missed_spoofs": 45,
+      "missed_spoof_rate": 36.0,
+      "missed_spoof_ci": [
+        28.12,
+        44.72
+      ],
+      "balanced_acc": 66.8
+    },
+    "Cond 2 (V5 Aug)": {
+      "auc": 0.8084,
+      "auc_ci_1000": [
+        0.7581,
+        0.8568
+      ],
+      "auc_ci_500": [
+        0.7571,
+        0.8566
+      ],
+      "eer": 26.0,
+      "threshold": 0.4145,
+      "confusion_matrix": {
+        "tn": 117,
+        "fp": 8,
+        "fn": 56,
+        "tp": 69
+      },
+      "human_total": 125,
+      "human_recall": 93.6,
+      "human_recall_ci": [
+        87.88,
+        96.72
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 55.2,
+      "spoof_recall_ci": [
+        46.46,
+        63.63
+      ],
+      "human_false_alarms": 8,
+      "human_fa_rate": 6.4,
+      "human_fa_ci": [
+        3.28,
+        12.12
+      ],
+      "missed_spoofs": 56,
+      "missed_spoof_rate": 44.8,
+      "missed_spoof_ci": [
+        36.37,
+        53.54
+      ],
+      "balanced_acc": 74.4
+    },
+    "Cond 3 (V5+MW)": {
+      "auc": 0.8075,
+      "auc_ci_1000": [
+        0.7574,
+        0.856
+      ],
+      "auc_ci_500": [
+        0.7569,
+        0.8543
+      ],
+      "eer": 26.4,
+      "threshold": 0.4358,
+      "confusion_matrix": {
+        "tn": 116,
+        "fp": 9,
+        "fn": 58,
+        "tp": 67
+      },
+      "human_total": 125,
+      "human_recall": 92.8,
+      "human_recall_ci": [
+        86.88,
+        96.17
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 53.6,
+      "spoof_recall_ci": [
+        44.88,
+        62.1
+      ],
+      "human_false_alarms": 9,
+      "human_fa_rate": 7.2,
+      "human_fa_ci": [
+        3.83,
+        13.12
+      ],
+      "missed_spoofs": 58,
+      "missed_spoof_rate": 46.4,
+      "missed_spoof_ci": [
+        37.9,
+        55.12
+      ],
+      "balanced_acc": 73.2
+    },
+    "paired_v4_vs_v5_auc_diff": {
+      "diff": 0.1207,
+      "ci_95": [
+        0.067,
+        0.1743
+      ]
+    }
+  },
+  "Physical Access (PA)": {
+    "Cond 0 (V4 Base)": {
+      "auc": 0.8646,
+      "auc_ci_1000": [
+        0.8183,
+        0.9087
+      ],
+      "auc_ci_500": [
+        0.8178,
+        0.9066
+      ],
+      "eer": 24.0,
+      "threshold": 0.7659,
+      "confusion_matrix": {
+        "tn": 102,
+        "fp": 23,
+        "fn": 33,
+        "tp": 92
+      },
+      "human_total": 125,
+      "human_recall": 81.6,
+      "human_recall_ci": [
+        73.9,
+        87.41
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 73.6,
+      "spoof_recall_ci": [
+        65.25,
+        80.54
+      ],
+      "human_false_alarms": 23,
+      "human_fa_rate": 18.4,
+      "human_fa_ci": [
+        12.59,
+        26.1
+      ],
+      "missed_spoofs": 33,
+      "missed_spoof_rate": 26.4,
+      "missed_spoof_ci": [
+        19.46,
+        34.75
+      ],
+      "balanced_acc": 77.6
+    },
+    "Cond 1 (V4+MW)": {
+      "auc": 0.8535,
+      "auc_ci_1000": [
+        0.8015,
+        0.8978
+      ],
+      "auc_ci_500": [
+        0.8018,
+        0.8992
+      ],
+      "eer": 21.6,
+      "threshold": 0.7843,
+      "confusion_matrix": {
+        "tn": 76,
+        "fp": 49,
+        "fn": 24,
+        "tp": 101
+      },
+      "human_total": 125,
+      "human_recall": 60.8,
+      "human_recall_ci": [
+        52.04,
+        68.91
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 80.8,
+      "spoof_recall_ci": [
+        73.02,
+        86.74
+      ],
+      "human_false_alarms": 49,
+      "human_fa_rate": 39.2,
+      "human_fa_ci": [
+        31.09,
+        47.96
+      ],
+      "missed_spoofs": 24,
+      "missed_spoof_rate": 19.2,
+      "missed_spoof_ci": [
+        13.26,
+        26.98
+      ],
+      "balanced_acc": 70.8
+    },
+    "Cond 2 (V5 Aug)": {
+      "auc": 0.8258,
+      "auc_ci_1000": [
+        0.7704,
+        0.8719
+      ],
+      "auc_ci_500": [
+        0.7687,
+        0.8699
+      ],
+      "eer": 24.8,
+      "threshold": 0.4145,
+      "confusion_matrix": {
+        "tn": 113,
+        "fp": 12,
+        "fn": 56,
+        "tp": 69
+      },
+      "human_total": 125,
+      "human_recall": 90.4,
+      "human_recall_ci": [
+        83.97,
+        94.42
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 55.2,
+      "spoof_recall_ci": [
+        46.46,
+        63.63
+      ],
+      "human_false_alarms": 12,
+      "human_fa_rate": 9.6,
+      "human_fa_ci": [
+        5.58,
+        16.03
+      ],
+      "missed_spoofs": 56,
+      "missed_spoof_rate": 44.8,
+      "missed_spoof_ci": [
+        36.37,
+        53.54
+      ],
+      "balanced_acc": 72.8
+    },
+    "Cond 3 (V5+MW)": {
+      "auc": 0.8404,
+      "auc_ci_1000": [
+        0.7872,
+        0.8868
+      ],
+      "auc_ci_500": [
+        0.7853,
+        0.8839
+      ],
+      "eer": 25.2,
+      "threshold": 0.4358,
+      "confusion_matrix": {
+        "tn": 112,
+        "fp": 13,
+        "fn": 56,
+        "tp": 69
+      },
+      "human_total": 125,
+      "human_recall": 89.6,
+      "human_recall_ci": [
+        83.02,
+        93.82
+      ],
+      "spoof_total": 125,
+      "spoof_recall": 55.2,
+      "spoof_recall_ci": [
+        46.46,
+        63.63
+      ],
+      "human_false_alarms": 13,
+      "human_fa_rate": 10.4,
+      "human_fa_ci": [
+        6.18,
+        16.98
+      ],
+      "missed_spoofs": 56,
+      "missed_spoof_rate": 44.8,
+      "missed_spoof_ci": [
+        36.37,
+        53.54
+      ],
+      "balanced_acc": 72.4
+    },
+    "paired_v4_vs_v5_auc_diff": {
+      "diff": 0.0389,
+      "ci_95": [
+        -0.022,
+        0.1032
+      ]
+    }
+  }
+}
