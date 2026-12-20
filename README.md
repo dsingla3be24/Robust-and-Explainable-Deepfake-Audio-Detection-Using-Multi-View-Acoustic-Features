@@ -124,16 +124,12 @@ python tests/run_tests.py --suite basic
 
 ---
 
-## 👥 Authors & Attribution
+## 👥 Authors
 
-**B.E. Third Year CSE Joint Project (2026–2027)** · *Thapar Institute of Engineering and Technology, Patiala*
-
-| Author | Roll No. | GitHub | Contributions |
-| :--- | :---: | :--- | :--- |
-| **Dhruv Singla** | `1024170434` | [@dsingla3be24](https://github.com/dsingla3be24) | Dataset prep, V4/V5 models, evaluation, FastAPI/UI & docs |
-| **Srishti** | `1024170451` | — | Dataset prep, V4/V5 models, evaluation, FastAPI/UI & docs |
-
-Supervised by **Ms. Arushi**, Lab Instructor (CSED). See [AUTHORS.md](AUTHORS.md) for full details.
+| Author | Roll No. |
+| :--- | :---: |
+| **Dhruv Singla** | `1024170434` |
+| **Srishti** | `1024170451` |
 
 ---
 
